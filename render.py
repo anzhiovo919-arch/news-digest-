@@ -26,7 +26,7 @@ def render_site(cfg, digest, data_dir, site_dir):
 
     (site_dir / "data" / "search.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
     (site_dir / "index.html").write_text(
-        env.get_template("index.html.j2").render(metas=metas, cfg=cfg, root=".",cfg=cfg), encoding="utf-8")
+        env.get_template("index.html.j2").render(metas=metas, cfg=cfg, root="."), encoding="utf-8")
 
     assets = ROOT / "assets"
     if assets.exists():
