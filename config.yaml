@@ -1,12 +1,12 @@
 site:
   title: 每日权威媒体简报
-  base_url: https://YOURNAME.github.io/news-digest   # 部署后改成你的地址
+  base_url: https://anzhiovo919-arch.github.io/news-digest   # 部署后改成你的地址
 
 select:
   max_items: 18
   per_category: {news: 5, business: 3, technology: 3, health: 2, earth: 2, society: 2, sports: 1, culture: 1}
 
-keywords: ["人工智能", "芯片", "关税", "气候"]   # 关键词订阅
+keywords: ["人工智能", "芯片", "关税", "金融","健康","地球"]   # 关键词订阅
 
 llm:
   base_url: ${LLM_BASE_URL}
