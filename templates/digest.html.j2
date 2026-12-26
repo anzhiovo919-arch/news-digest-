@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ cfg.site.title }} · 归档与搜索</title>
+<link rel="stylesheet" href="{{ root }}/assets/style.css">
+</head>
+<body>
+<header class="masthead"><div class="wrap"><span class="brand">{{ cfg.site.title }}</span></div></header>
+<main class="wrap">
+  <h1>往期归档 / 搜索</h1>
+  <input id="q" class="search" placeholder="搜索标题、摘要、媒体或日期（如：芯片、BBC、2026-12）">
+  <p id="count" class="sub"></p>
+  <div id="results"></div>
+
+  <h2>全部期数</h2>
+  <ul class="archive">
+  {% for m in metas %}
+    <li><a href="digest/{{ m.date }}.html">{{ m.date }}</a> · {{ m.title }} · {{ m.total }} 条 · {{ m.sources }} 家媒体
+      <div class="mini">{{ m.top|join(' ｜ ') }}</div></li>
+  {% endfor %}
+  </ul>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
