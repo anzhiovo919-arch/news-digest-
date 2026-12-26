@@ -1,0 +1,71 @@
+site:
+  title: 每日权威媒体简报
+  base_url: https://YOURNAME.github.io/news-digest   # 部署后改成你的地址
+
+select:
+  max_items: 18
+  per_category: {news: 5, business: 3, technology: 3, health: 2, earth: 2, society: 2, sports: 1, culture: 1}
+
+keywords: ["人工智能", "芯片", "关税", "气候"]   # 关键词订阅
+
+llm:
+  base_url: ${LLM_BASE_URL}
+  model: ${LLM_MODEL}
+  api_key: ${LLM_API_KEY}
+  temperature: 0.2
+  max_tokens: 8000
+
+push:
+  provider: wxpusher
+  app_token: ${WXPUSHER_APP_TOKEN}
+  uid: ${WXPUSHER_UID}
+  allow_extra: false        # true 时才允许“其他时间点”的第二条推送
+
+limits:                     # 每源进入 LLM 前的最大条数（控制成本）
+  bbc: 42
+  aljazeera: 15
+  theguardian: 28
+  reuters: 8
+  ap: 8
+  people: 12
+  cctv: 14
+  bjnews: 12
+  xinhua: 14
+  chinanews: 14
+
+sources:
+  bbc:
+    feeds:
+      - {url: "https://feeds.bbci.co.uk/news/rss.xml", category: news}
+      - {url: "https://feeds.bbci.co.uk/news/world/rss.xml", category: news}
+      - {url: "https://feeds.bbci.co.uk/news/business/rss.xml", category: business}
+      - {url: "https://feeds.bbci.co.uk/news/technology/rss.xml", category: technology}
+      - {url: "https://feeds.bbci.co.uk/news/health/rss.xml", category: health}
+      - {url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", category: earth}
+  aljazeera:
+    feeds:
+      - {url: "https://www.aljazeera.com/xml/rss/all.xml", category: news}
+  theguardian:
+    feeds:
+      - {url: "https://www.theguardian.com/world/rss", category: news}
+      - {url: "https://www.theguardian.com/business/rss", category: business}
+      - {url: "https://www.theguardian.com/technology/rss", category: technology}
+      - {url: "https://www.theguardian.com/society/health/rss", category: health}
+      - {url: "https://www.theguardian.com/environment/rss", category: earth}
+  reuters:   # 官方 RSS 已停用，用 Google News RSS 限定 site:reuters.com
+    feeds:
+      - {url: "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen", category: news}
+  ap:
+    feeds:
+      - {url: "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen", category: news}
+  people:
+    nodes: ["01", "02", "03", "04"]        # 人民日报电子版要闻版
+  cctv:
+    pages: ["https://news.cctv.com/", "https://news.cctv.com/china/", "https://news.cctv.com/world/", "https://news.cctv.com/tech/"]
+  bjnews:
+    pages: ["https://www.bjnews.com.cn/", "https://www.bjnews.com.cn/news"]
+  xinhua:
+    pages: ["https://www.news.cn/", "https://www.news.cn/politics/index.html", "https://www.news.cn/world/index.html", "https://www.news.cn/fortune/index.htm"]
+  chinanews:
+    rss: ["http://www.chinanews.com.cn/rss/scroll-news.xml", "http://www.chinanews.com.cn/rss/china.xml", "http://www.chinanews.com.cn/rss/world.xml"]
+    pages: ["https://www.chinanews.com.cn/"]
