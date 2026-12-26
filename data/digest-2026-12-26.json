@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-26",
+  "title": "周末合刊 · 12月26日",
+  "weekend": true,
+  "generated_at": "2026-12-26T21:22+08:00",
+  "window_start": "12-25 08:00",
+  "window_end": "12-26 08:00",
+  "raw_count": 722,
+  "total_events": 18,
+  "source_count": 8,
+  "top": [
+    {
+      "key": "e17",
+      "title_zh": "中共中央政治局召开民主生活会"
+    },
+    {
+      "key": "e5",
+      "title_zh": "特立尼达和多巴哥从古巴撤走外交人员"
+    },
+    {
+      "key": "e43",
+      "title_zh": "中国警告美国芯片法案或致全球经济混乱"
+    },
+    {
+      "key": "e4",
+      "title_zh": "芬兰上空疑似俄导弹被击落后北约加强防御"
+    },
+    {
+      "key": "e8",
+      "title_zh": "普京签署总统令征召28.6万人入伍"
+    }
+  ],
+  "categories": {
+    "news": [
+      {
+        "title_zh": "中共中央政治局召开民主生活会",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200023.html",
+            "published_at": "2026-12-26T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话",
+            "url": "https://www.news.cn/politics/20261225/f873077719294569b59bfd92f65ce0bf/c.html",
+            "published_at": "2026-12-25T19:01:43+08:00",
+            "snippet": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话-"
+          }
+        ],
+        "key": "e17",
+        "summary": "中共中央政治局召开民主生活会，习近平总书记主持会议并发表重要讲话。会议强调持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。",
+        "angle": "人民日报侧重会议主题表述；新华社侧重会议召开及习近平主持讲话信息。",
+        "n_sources": 2,
+        "sources": [
+          "人民日报",
+          "新华社"
+        ],
+        "latest_time": "12-26 05:00"
+      },
+      {
+        "title_zh": "特立尼达和多巴哥从古巴撤走外交人员",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
+            "published_at": "2026-12-26T06:18:00+08:00",
+            "snippet": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Why are tensions high between the US and Cuba right now?",
+            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-25T22:55:53+08:00",
+            "snippet": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+          }
+        ],
+        "key": "e5",
+        "summary": "美联社报道，随着对美国军事干预的担忧加剧，特立尼达和多巴哥从古巴撤走外交人员。BBC报道称，一系列经济制裁以及特朗普不断升级的军事行动威胁，使美国与古巴之间的紧张关系升至新高。",
+        "angle": "美联社侧重特立尼达和多巴哥撤走外交人员；BBC侧重美古紧张关系升级的原因。",
+        "n_sources": 2,
+        "sources": [
+          "美联社",
+          "BBC"
+        ],
+        "latest_time": "12-26 06:18"
+      },
+      {
+        "title_zh": "芬兰上空疑似俄导弹被击落后北约加强防御",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+            "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+            "published_at": "2026-12-26T06:54:57+08:00",
+            "snippet": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “Wh"
+          }
+        ],
+        "key": "e4",
+        "summary": "卫报报道，在芬兰上空疑似俄罗斯导弹被击落、发生越境事件后，北约表示将加强防御。北约秘书长称，联盟将“继续加强”东翼沿线的安全。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-26 06:54"
+      },
+      {
+        "title_zh": "普京签署总统令征召28.6万人入伍",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "普京签署总统令征召28.6万人入伍",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+            "published_at": "2026-12-26T06:05:00+08:00",
+            "snippet": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。"
+          }
+        ],
+        "key": "e8",
+        "summary": "中国新闻网报道，俄罗斯总统普京签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役，相应文件已在俄法律信息网站公布。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "latest_time": "12-26 06:05"
+      },
+      {
+        "title_zh": "俄乌节日停火结束 双方互指违约",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+            "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+            "published_at": "2026-12-26T05:54:32+08:00",
+            "snippet": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls "
+          }
+        ],
+        "key": "e9",
+        "summary": "卫报报道，俄罗斯与乌克兰之间的节日停火于周五结束，双方互相指责对方违反停火，但未发生大规模袭击。报道称，这是节日期间三次停火中的第一次，停火大体得到维持，莫斯科拒绝了延长停火的呼吁。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-26 05:54"
+      }
+    ],
+    "business": [
+      {
+        "title_zh": "人民日报刊文部署2027年经济工作",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作）",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200024.html",
+            "published_at": "2026-12-26T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e18",
+        "summary": "人民日报刊文，围绕稳中求进做好2027年经济工作，提出推动经济持续向新向优向好发展。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "latest_time": "12-26 05:00"
+      },
+      {
+        "title_zh": "我国高技术产业吸收外资同比增26.5%",
+        "category": "business",
+        "importance": 3,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "我国高技术产业吸收外资同比增26.5%",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200026.html",
+            "published_at": "2026-12-26T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e20",
+        "summary": "据人民日报报道，我国高技术产业吸收外资同比增长26.5%。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "latest_time": "12-26 05:00"
+      },
+      {
+        "title_zh": "更加积极有效的财政政策如何落地",
+        "category": "business",
+        "importance": 3,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "更加积极有效的财政政策如何落地",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200030.html",
+            "published_at": "2026-12-26T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e24",
+        "summary": "人民日报刊文探讨更加积极有效的财政政策如何落地。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "latest_time": "12-26 05:00"
+      }
+    ],
+    "technology": [
+      {
+        "title_zh": "中国警告美国芯片法案或致全球经济混乱",
+        "category": "technology",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "China warns of global economic chaos over US chip law",
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-25T22:01:20+08:00",
+            "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+            "published_at": "2026-12-25T08:33:24+08:00",
+            "snippet": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chip"
+          }
+        ],
+        "key": "e43",
+        "summary": "BBC报道称，中国警告美国芯片法案可能引发全球经济混乱，并提到特朗普承认该立法“很可能导致大规模贸易战，甚至更糟”。卫报报道称，特朗普表示将批准对中国获取先进人工智能芯片的限制，称不会否决国会通过的法案，并提及数周内将就古巴军事行动作出决定。",
+        "angle": "BBC侧重中国对芯片法案的警告及特朗普对贸易战风险的承认；卫报侧重特朗普表态批准限制中国获取先进AI芯片。",
+        "n_sources": 2,
+        "sources": [
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "12-25 22:01"
+      },
+      {
+        "title_zh": "纽约州将数据中心暂停令延至2027年底",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "New York governor extends moratorium on datacenters until end of 2027",
+            "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+            "published_at": "2026-12-26T04:12:36+08:00",
+            "snippet": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning cer"
+          }
+        ],
+        "key": "e29",
+        "summary": "卫报报道，纽约州州长凯西·霍楚尔将数据中心暂停令延长至2027年底，并称这是“全国最强的保障措施”；批评者认为暂停力度仍不够。报道未给出暂停令的具体适用范围与限制条款。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-26 04:12"
+      },
+      {
+        "title_zh": "英王圣诞致辞警告AI或遮蔽人性之光",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+            "published_at": "2026-12-25T23:10:36+08:00",
+            "snippet": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional "
+          }
+        ],
+        "key": "e39",
+        "summary": "英王查尔斯在圣诞致辞中警告，不应让人工智能的“白热”遮蔽“人性之光”。他表示人工智能既有带来巨大善的潜力，也可能造成巨大伤害。这是他在海格罗夫庄园录制的首次季节性广播。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-25 23:10"
+      }
+    ],
+    "health": [
+      {
+        "title_zh": "英格兰多数医院未达癌症患者等待目标",
+        "category": "health",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+            "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+            "published_at": "2026-12-26T02:06:22+08:00",
+            "snippet": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were de"
+          }
+        ],
+        "key": "e33",
+        "summary": "卫报独家调查发现，英格兰近九成NHS信托机构未达到癌症患者开始治疗的关键等待目标，约10万名癌症患者被迫等待。专家将这一结果称为“不可接受”。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-26 02:06"
+      },
+      {
+        "title_zh": "英国新禁烟法元旦生效 违者最低罚200英镑",
+        "category": "health",
+        "importance": 3,
+        "items": [
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "英国新禁烟法新年生效 违者最低罚200英镑",
+            "url": "https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml",
+            "published_at": "2026-12-26T02:03:45+08:00",
+            "snippet": "英国新出台的禁烟法将于明年元旦生效，商家将不得向该国2009年1月1日及以后出生的人群出售烟草制品，该禁令对该群体终身适用。"
+          }
+        ],
+        "key": "e34",
+        "summary": "英国新禁烟法将于明年元旦生效，商家不得向2009年1月1日及以后出生的人群出售烟草制品，该禁令对该群体终身适用。违者最低罚款200英镑。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "央视网"
+        ],
+        "latest_time": "12-26 02:03"
+      }
+    ],
+    "earth": [
+      {
+        "title_zh": "美国圣诞风暴致数千户断电航班延误",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T05:15:05+08:00",
+            "snippet": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+            "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-25T09:21:15+08:00",
+            "snippet": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+          }
+        ],
+        "key": "e15",
+        "summary": "BBC报道，美国圣诞风暴导致数千户断电、出行受阻。东北部受灾最重，已有超过2700架次航班延误、400架次取消。圣诞前夕的风暴还带来航班混乱，美国及加拿大沿海地区发布洪水预警，包括康涅狄格州部分地区。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-26 05:15"
+      },
+      {
+        "title_zh": "韩国西南部海域两船相撞致重油泄漏",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "韩国西南部海域两船相撞致重油泄漏",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
+            "published_at": "2026-12-25T17:38:39+08:00",
+            "snippet": "中新社首尔12月25日电 (记者 金旭)当地时间25日4时20分许，韩国西南部海域发生两船相撞事故，造成重油泄漏，事故未造成人员伤亡。韩国总统李在明已指示有关部门全力防止海洋污染扩散。"
+          }
+        ],
+        "key": "e59",
+        "summary": "当地时间25日4时20分许，韩国西南部海域发生两船相撞事故，造成重油泄漏，未造成人员伤亡。韩国总统李在明已指示有关部门全力防止海洋污染扩散。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "latest_time": "12-25 17:38"
+      }
+    ],
+    "society": [
+      {
+        "title_zh": "尼日利亚圣诞食品发放误传引发踩踏19死",
+        "category": "society",
+        "importance": 4,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+            "published_at": "2026-12-26T05:23:14+08:00",
+            "snippet": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout &nbsp;&nbsp; Reuters"
+          }
+        ],
+        "key": "e13",
+        "summary": "路透社报道，尼日利亚因一则关于圣诞食品发放的错误消息引发人群踩踏，造成19人死亡。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "路透社"
+        ],
+        "latest_time": "12-26 05:23"
+      },
+      {
+        "title_zh": "强化就业优先政策 促进家政服务业扩容",
+        "category": "society",
+        "importance": 3,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "强化就业优先政策加力稳就业 促进家政服务业提质扩容",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200029.html",
+            "published_at": "2026-12-26T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e23",
+        "summary": "人民日报报道，强化就业优先政策、加力稳就业，并促进家政服务业提质扩容。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "latest_time": "12-26 05:00"
+      }
+    ],
+    "sports": [
+      {
+        "title_zh": "美式橄榄球赛后球员家人遭威胁",
+        "category": "sports",
+        "importance": 2,
+        "items": [
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5",
+            "published_at": "2026-12-26T07:59:00+08:00",
+            "snippet": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Bears RB Kyle Monangai hurt, Packers LB Zaire Franklin denies 'dirty' play",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGxjd2EzdUxVZm42d0ZCMHZTS245NWZlVXR1c0YzVjRXQS1ra2VOMUtsT181TFlIN3BzbWh1N3NrYVhkTjIxUUFpek5HQlhXY0ZqZzI2RUZoV2wtd21vSm44b1FsWmxhTzBrNUttaXJBaGJaNzZISVRRcldPU0NpbVN1REV6WldLdUpXUGNQS09iMXJPRlctR2tHZ1FBUjVwV1huZFFkLVZiTHVzUUlMYWFBMnlEaXpMRnFj?oc=5",
+            "published_at": "2026-12-26T07:47:43+08:00",
+            "snippet": "Bears RB Kyle Monangai hurt, Packers LB Zaire Franklin denies 'dirty' play &nbsp;&nbsp; Reuters"
+          }
+        ],
+        "key": "e1",
+        "summary": "美联社报道，绿湾包装工队线卫扎伊尔·富兰克林表示，在与芝加哥熊队跑卫凯尔·莫南盖的一次对抗后，他的家人遭到威胁。路透社报道，莫南盖在该次对抗中受伤，富兰克林否认自己的动作属于“肮脏”打法。",
+        "angle": "美联社侧重富兰克林家人遭威胁；路透社侧重莫南盖受伤及富兰克林否认“肮脏”打法。",
+        "n_sources": 2,
+        "sources": [
+          "美联社",
+          "路透社"
+        ],
+        "latest_time": "12-26 07:59"
+      }
+    ],
+    "culture": []
+  },
+  "category_order": [
+    "news",
+    "business",
+    "technology",
+    "health",
+    "earth",
+    "society",
+    "sports",
+    "culture"
+  ],
+  "category_labels": {
+    "news": "时政国际",
+    "business": "财经",
+    "technology": "科技",
+    "health": "健康",
+    "earth": "环境与地球",
+    "society": "社会",
+    "sports": "体育",
+    "culture": "文化"
+  },
+  "keyword_hits": [
+    {
+      "key": "e43",
+      "title_zh": "中国警告美国芯片法案或致全球经济混乱",
+      "sources": [
+        "BBC",
+        "卫报"
+      ]
+    },
+    {
+      "key": "e39",
+      "title_zh": "英王圣诞致辞警告AI或遮蔽人性之光",
+      "sources": [
+        "卫报"
+      ]
+    }
+  ],
+  "keywords": [
+    "人工智能",
+    "芯片",
+    "关税",
+    "金融",
+    "健康",
+    "地球"
+  ],
+  "weekly": [],
+  "errors": []
+}
