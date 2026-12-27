@@ -49,13 +49,14 @@ jobs:
           git diff --cached --quiet || git commit -m "digest: $(TZ=Asia/Shanghai date +%F)"
           git push
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with: { path: site }
 
       - id: deployment
         uses: actions/deploy-pages@v4
 
       - name: Push to WeChat
+        if:always()
         env:
           WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
           WXPUSHER_UID: ${{ secrets.WXPUSHER_UID }}
