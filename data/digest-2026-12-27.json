@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-27",
+  "title": "周末合刊 · 12月27日",
+  "weekend": true,
+  "generated_at": "2026-12-27T10:25+08:00",
+  "window_start": "12-26 08:00",
+  "window_end": "12-27 08:00",
+  "raw_count": 725,
+  "total_events": 18,
+  "source_count": 10,
+  "top": [
+    {
+      "key": "e2",
+      "title_zh": "以军空袭贝鲁特附近目标 称打死真主党总参谋长"
+    },
+    {
+      "key": "e6",
+      "title_zh": "基辅停火结束后遭导弹袭击 泽连斯基警告大规模打击"
+    },
+    {
+      "key": "e1",
+      "title_zh": "伊拉克因民兵威胁美使馆进入最高警戒"
+    },
+    {
+      "key": "e5",
+      "title_zh": "波兰称俄无人机坠入境内 芬兰报告领空侵犯"
+    },
+    {
+      "key": "e65",
+      "title_zh": "京冀首条跨省域地铁22号线正式通车"
+    }
+  ],
+  "categories": {
+    "news": [
+      {
+        "title_zh": "以军空袭贝鲁特附近目标 称打死真主党总参谋长",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+            "published_at": "2026-12-27T06:45:00+08:00",
+            "snippet": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "以军称打死黎真主党武装总参谋长",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+            "published_at": "2026-12-27T06:36:47+08:00",
+            "snippet": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+            "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+            "published_at": "2026-12-27T05:51:28+08:00",
+            "snippet": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese cap"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+            "published_at": "2026-12-27T05:37:24+08:00",
+            "snippet": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon"
+          }
+        ],
+        "key": "e2",
+        "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区的袭击中打死黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。报道称这是数月来首次在黎巴嫩首都附近实施打击，以军电台称目标是真主党军事部门负责人。",
+        "angle": "美联社侧重数月来首次在黎首都附近打击；中国新闻网侧重以军声明与被打死人员身份；卫报侧重停火协议遭破坏；半岛电视台侧重以方称打击真主党总参谋长。",
+        "n_sources": 4,
+        "sources": [
+          "美联社",
+          "中国新闻网",
+          "卫报",
+          "半岛电视台"
+        ],
+        "latest_time": "12-27 06:45"
+      },
+      {
+        "title_zh": "基辅停火结束后遭导弹袭击 泽连斯基警告大规模打击",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+            "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+            "published_at": "2026-12-26T22:39:23+08:00",
+            "snippet": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce "
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T21:05:14+08:00",
+            "snippet": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+            "published_at": "2026-12-27T02:44:12+08:00",
+            "snippet": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year."
+          }
+        ],
+        "key": "e6",
+        "summary": "基辅在圣诞节停火结束后遭导弹袭击，市长称一人死亡、至少12人受伤。泽连斯基警告俄罗斯可能在下一个停火前发动“大规模”打击。报道称扎波罗热和敖德萨也报告袭击，乌方指责俄方用朝鲜导弹袭击基辅一座发电厂。",
+        "angle": "卫报侧重停火结束后基辅遭袭及伤亡；BBC侧重泽连斯基对“大规模”打击的警告；半岛电视台侧重乌方指责俄使用朝鲜导弹袭击基辅发电厂。",
+        "n_sources": 3,
+        "sources": [
+          "卫报",
+          "BBC",
+          "半岛电视台"
+        ],
+        "latest_time": "12-27 02:44"
+      },
+      {
+        "title_zh": "伊拉克因民兵威胁美使馆进入最高警戒",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Iraq puts security forces on highest alert after militia threat",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+            "published_at": "2026-12-27T07:57:38+08:00",
+            "snippet": "Iraq puts security forces on highest alert after militia threat &nbsp;&nbsp; Reuters"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+            "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+            "published_at": "2026-12-27T07:53:03+08:00",
+            "snippet": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM."
+          },
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "美国大使馆受威胁 伊拉克加强首都安保",
+            "url": "https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml",
+            "published_at": "2026-12-27T05:09:59+08:00",
+            "snippet": "伊拉克内政部当地时间12月26日发表声明说，内政部长亚西尔·马利基已指示内政部各安全单位在首都巴格达全境进行部署，以加强安保措施，并坚决打击任何违法行为或破坏公共安全与秩序的企图。"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+            "published_at": "2026-12-27T04:22:46+08:00",
+            "snippet": "Iraq on high alert after Kataib Hezbollah threatens US embassy"
+          }
+        ],
+        "key": "e1",
+        "summary": "伊拉克内政部12月26日发表声明称，内政部长亚西尔·马利基已指示各安全单位在首都巴格达全境部署，加强安保措施，打击违法行为及破坏公共安全与秩序的企图。此前有民兵组织发出针对美国大使馆的威胁，伊拉克因此将安全部队置于最高警戒状态。",
+        "angle": "路透社侧重安全部队进入最高警戒；半岛电视台侧重部署情况及民兵组织对美国使馆的警告；央视网侧重内政部声明与巴格达安保部署。",
+        "n_sources": 3,
+        "sources": [
+          "路透社",
+          "半岛电视台",
+          "央视网"
+        ],
+        "latest_time": "12-27 07:57"
+      },
+      {
+        "title_zh": "波兰称俄无人机坠入境内 芬兰报告领空侵犯",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Poland says Russian drone crashed on its territory",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+            "published_at": "2026-12-27T05:40:08+08:00",
+            "snippet": "Poland says Russian drone crashed on its territory &nbsp;&nbsp; Reuters"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Poland and Finland report new Russian military airspace violations",
+            "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+            "published_at": "2026-12-27T05:25:48+08:00",
+            "snippet": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T00:48:08+08:00",
+            "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+          }
+        ],
+        "key": "e5",
+        "summary": "波兰称一架俄罗斯无人机坠入其境内。芬兰指控俄罗斯再次侵犯其领空，芬兰国防部长表示严肃对待这一“疑似领土侵犯”并已展开调查。报道称这些最新事件引发对俄乌战争可能蔓延至北约国家的更多担忧。",
+        "angle": "路透社侧重波兰称俄无人机坠入境内；半岛电视台侧重波兰与芬兰报告新的俄军领空侵犯；BBC侧重芬兰指控及调查启动。",
+        "n_sources": 3,
+        "sources": [
+          "路透社",
+          "半岛电视台",
+          "BBC"
+        ],
+        "latest_time": "12-27 05:40"
+      },
+      {
+        "title_zh": "京冀首条跨省域地铁22号线正式通车",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "北京地铁22号线试运行 轨道跨域互通如何推动“同城一体”发展",
+            "url": "https://www.bjnews.com.cn/detail/1798328271129228.html",
+            "published_at": "2026-12-27T07:51:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "京冀首条跨省域地铁开通试运营",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html",
+            "published_at": "2026-12-27T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "一条地铁连京冀，通勤线也是发展线",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200051.html",
+            "published_at": "2026-12-27T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "城市体验官｜22号线开通首日，和燕郊人一起探探通勤路",
+            "url": "https://www.bjnews.com.cn/detail/1798280879129174.html",
+            "published_at": "2026-12-26T18:27:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+          },
+          {
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "京冀首条跨省域地铁北京地铁22号线正式通车运营",
+            "url": "https://www.news.cn/photo/20261226/7ddba504a0e5402d80acc9a6859b6007/c.html",
+            "published_at": "2026-12-26T15:45:31+08:00",
+            "snippet": "京冀首条跨省域地铁北京地铁22号线正式通车运营-12月26日，京冀首条跨省域城市轨道交通线路——北京地铁22号线（红庙—平谷）正式通车运营。"
+          }
+        ],
+        "key": "e65",
+        "summary": "京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营，12月26日开通。新京报关注试运行与轨道跨域互通如何推动“同城一体”发展，并推出城市体验官探访燕郊人通勤路；人民日报以“一条地铁连京冀，通勤线也是发展线”为题报道开通试运营。",
+        "angle": "新华社侧重通车运营事实；人民日报侧重通勤与发展；新京报侧重同城一体与通勤体验。",
+        "n_sources": 3,
+        "sources": [
+          "新京报",
+          "人民日报",
+          "新华社"
+        ],
+        "latest_time": "12-27 07:51"
+      }
+    ],
+    "business": [
+      {
+        "title_zh": "中国2026年经济稳增长数据回顾",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "2026中国经济回眸丨巩固“稳”的基础",
+            "url": "https://www.news.cn/fortune/20261226/36dba1e4c278423cbc6749cb7dba4138/c.html",
+            "published_at": "2026-12-26T16:25:09+08:00",
+            "snippet": "2026中国经济回眸丨巩固“稳”的基础-"
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html",
+            "published_at": "2026-12-27T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e72",
+        "summary": "新华社以“2026中国经济回眸丨巩固‘稳’的基础”回顾2026年中国经济；人民日报刊文《破除卡点堵点，变潜力为势能》，属“稳中求进，做好2027年经济工作”系列。",
+        "angle": "新华社侧重2026年经济“稳”的基础回顾；人民日报侧重破除卡点堵点、变潜力为势能。",
+        "n_sources": 2,
+        "sources": [
+          "新华社",
+          "人民日报"
+        ],
+        "latest_time": "12-27 05:00"
+      },
+      {
+        "title_zh": "2027年全球经济五大威胁：AI崩盘到厄尔尼诺",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+            "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+            "published_at": "2026-12-26T16:00:16+08:00",
+            "snippet": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can c"
+          }
+        ],
+        "key": "e64",
+        "summary": "卫报报道，2026年全球经济表现出的韧性超出预期，但多种力量可能扰乱其稳定。文章列举了2027年全球经济的五大威胁，包括AI崩盘和厄尔尼诺。素材仅提供标题与摘要，未展开其余威胁的具体内容。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-26 16:00"
+      },
+      {
+        "title_zh": "英国节礼日销售客流同比下降11%",
+        "category": "business",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Boxing Day sales footfall down 11% year on year",
+            "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T02:08:04+08:00",
+            "snippet": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+            "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T00:45:35+08:00",
+            "snippet": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions."
+          }
+        ],
+        "key": "e56",
+        "summary": "BBC报道，MRI Software数据显示，英国所有零售地点的节礼日客流较去年同期下降11%。BBC商业记者另就今年节礼日销售受何因素影响进行观察，背景是商业街销售预测走低。",
+        "angle": "两家均为BBC，侧重不同：一则报道客流数据，一则由记者观察销售影响因素。",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-27 02:08"
+      }
+    ],
+    "technology": [
+      {
+        "title_zh": "中国日均词元调用量超1200万亿",
+        "category": "technology",
+        "importance": 4,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "我国日均词元调用量超1200万亿",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200050.html",
+            "published_at": "2026-12-27T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "稳增长 创新高！一组数据看2026中国向上的轨迹",
+            "url": "https://news.cctv.com/2026/12/27/ARTIxlPXaY6BwNt4BF1qdqRU261227.shtml",
+            "published_at": "2026-12-27T06:26:23+08:00",
+            "snippet": "本周，多领域发布最新数据，2026粮食丰产托稳民生，2000亿件快递串起城乡烟火，2600多万充电桩支撑绿色出行，日均1200万亿词元调用，托举新兴产业的未来，每一个突破纪录的数字背后都是高质量发展的扎实脚步，是大国稳稳向上的轨迹。"
+          }
+        ],
+        "key": "e57",
+        "summary": "人民日报报道我国日均词元调用量超1200万亿。央视网在盘点本周多领域数据时提到，粮食丰产、2000亿件快递、2600多万充电桩与日均1200万亿词元调用共同构成2026年中国向上的轨迹，称这些突破纪录的数字背后是高质量发展的扎实脚步。",
+        "angle": "人民日报侧重词元调用量这一单项数据；央视网将其纳入粮食、快递、充电桩等多领域数据盘点。",
+        "n_sources": 2,
+        "sources": [
+          "人民日报",
+          "央视网"
+        ],
+        "latest_time": "12-27 06:26"
+      },
+      {
+        "title_zh": "中国成功发射遥感五十六号04-09星",
+        "category": "technology",
+        "importance": 4,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "中国成功发射遥感五十六号04-09星",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+            "published_at": "2026-12-26T21:29:24+08:00",
+            "snippet": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。"
+          },
+          {
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "我国成功发射遥感五十六号04-09星",
+            "url": "https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html",
+            "published_at": "2026-12-26T20:15:37+08:00",
+            "snippet": "我国成功发射遥感五十六号04-09星-"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "我国成功发射遥感五十六号04-09星",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755362.shtml",
+            "published_at": "2026-12-26T20:15:05+08:00",
+            "snippet": "中新网北京12月26日电 (马帅莎 张艳)北京时间12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04一09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域。"
+          }
+        ],
+        "key": "e58",
+        "summary": "据中国航天科技集团消息，北京时间12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域。",
+        "angle": "中新网提供发射时间、地点、火箭型号及卫星用途等细节；新华社仅作标题级报道。",
+        "n_sources": 2,
+        "sources": [
+          "中国新闻网",
+          "新华社"
+        ],
+        "latest_time": "12-26 21:29"
+      },
+      {
+        "title_zh": "美国拟收紧出口管制 能否阻断中国AI芯片",
+        "category": "technology",
+        "importance": 4,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Can the US block China’s access to AI chips?",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+            "published_at": "2026-12-27T03:04:00+08:00",
+            "snippet": "Trump says he will sign a bill tightening export controls."
+          }
+        ],
+        "key": "e61",
+        "summary": "半岛电视台报道，特朗普表示将签署一项收紧出口管制的法案，并以此讨论美国能否阻断中国获取AI芯片。素材仅提供标题与一句摘要，未涉及具体管制措施或中方回应。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "半岛电视台"
+        ],
+        "latest_time": "12-27 03:04"
+      }
+    ],
+    "health": [
+      {
+        "title_zh": "健康中国建设加速 目标人均预期寿命80岁",
+        "category": "health",
+        "importance": 3,
+        "items": [
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "对话 | 健康中国：加快建设",
+            "url": "https://news.cctv.com/2026/12/27/ARTIszvOk4U7BFZgluwOYzfw261226.shtml",
+            "published_at": "2026-12-27T02:00:05+08:00",
+            "snippet": "健康中国建设加速向前，从城市到乡村，医疗卫生服务网络不断织密，《国民健康“十五五”规划》提出，到2030年，全国居民健康素养水平目标为40%‌，人均预期寿命达到80岁。对话国家卫生健康委员会党组书记、主任雷海潮，深度解析健康优先发展战略。"
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "为健康中国建设贡献中医力量",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html",
+            "published_at": "2026-12-27T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e70",
+        "summary": "央视网对话国家卫生健康委员会党组书记、主任雷海潮，解析健康优先发展战略。《国民健康“十五五”规划》提出，到2030年全国居民健康素养水平目标为40%，人均预期寿命达到80岁。人民日报另刊文谈为健康中国建设贡献中医力量。",
+        "angle": "央视网侧重规划目标与健康优先发展战略；人民日报侧重中医力量。",
+        "n_sources": 2,
+        "sources": [
+          "央视网",
+          "人民日报"
+        ],
+        "latest_time": "12-27 05:00"
+      }
+    ],
+    "earth": [
+      {
+        "title_zh": "厄瓜多尔山体滑坡致至少17人死亡 救援展开",
+        "category": "earth",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Rescuers search for survivors after deadly Ecuador landslides",
+            "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T11:50:18+08:00",
+            "snippet": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+          }
+        ],
+        "key": "e24",
+        "summary": "BBC报道，厄瓜多尔埃斯梅拉达斯省因暴雨引发山体滑坡，政府称至少17人死亡，救援人员正在搜寻幸存者。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-26 11:50"
+      },
+      {
+        "title_zh": "美国东北部风暴持续扰乱假日出行",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "US storm continues to disrupt holiday travel",
+            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T23:12:08+08:00",
+            "snippet": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
+          }
+        ],
+        "key": "e20",
+        "summary": "BBC报道，美国东北部在圣诞节当天受风暴影响最严重，航班延误和取消持续到周六上午，风暴继续扰乱假日出行。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-26 23:12"
+      }
+    ],
+    "society": [
+      {
+        "title_zh": "巴西一养老院火灾致14人死亡",
+        "category": "society",
+        "importance": 4,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "巴西南部一养老院火灾致14人死亡",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+            "published_at": "2026-12-27T06:03:21+08:00",
+            "snippet": "中新社圣保罗12月26日电 巴西圣卡塔琳娜州消防部门26日通报，该州贝卢港市一家养老院发生的火灾已造成14人死亡，另有7人被送医救治。"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T20:10:29+08:00",
+            "snippet": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+          }
+        ],
+        "key": "e29",
+        "summary": "巴西圣卡塔琳娜州贝卢港市一家养老院发生火灾，造成14人死亡，另有7人被送医救治。消防部门通报了伤亡情况，BBC称有其他人从该设施中被救出。",
+        "angle": "中国新闻网侧重消防部门通报的伤亡与送医人数；BBC侧重养老院火灾及人员获救情况。",
+        "n_sources": 2,
+        "sources": [
+          "中国新闻网",
+          "BBC"
+        ],
+        "latest_time": "12-27 06:03"
+      },
+      {
+        "title_zh": "尼日利亚人群踩踏致21人死亡 事发等待食品礼物",
+        "category": "society",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+            "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T04:45:16+08:00",
+            "snippet": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+          }
+        ],
+        "key": "e28",
+        "summary": "BBC报道，尼日利亚发生人群踩踏事件，造成21人死亡，事发时人们正在等待食品和圣诞礼物。报道称，此前一天尼日利亚南部类似事件已造成至少19人死亡。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-27 04:45"
+      }
+    ],
+    "sports": [
+      {
+        "title_zh": "曼城2-1胜纽卡斯尔 多纳鲁马失误引关注",
+        "category": "sports",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+            "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+            "published_at": "2026-12-27T07:25:44+08:00",
+            "snippet": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+            "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T07:41:23+08:00",
+            "snippet": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-27T06:00:02+08:00",
+            "snippet": "How Newcastle and Man City players rated following their Premier League match."
+          }
+        ],
+        "key": "e95",
+        "summary": "英超比赛中曼城2-1战胜纽卡斯尔，门将多纳鲁马再次出现失误。曼城主帅马雷斯卡承认多纳鲁马可能需要休息。半岛电视台还提到布莱顿再次取胜、利物浦被赫尔城逼平。",
+        "angle": "半岛电视台侧重比赛结果与积分形势；BBC 侧重多纳鲁马失误及球员评分。",
+        "n_sources": 2,
+        "sources": [
+          "半岛电视台",
+          "BBC"
+        ],
+        "latest_time": "12-27 07:41"
+      }
+    ],
+    "culture": [
+      {
+        "title_zh": "流失美国80年 子弹库战国帛书《四时令》回归",
+        "category": "culture",
+        "importance": 4,
+        "items": [
+          {
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "子弹库战国帛书《四时令》回归祖国",
+            "url": "https://www.news.cn/photo/20261226/976172fd93d442bf8175a2f6af0e96d9/c.html",
+            "published_at": "2026-12-26T15:54:45+08:00",
+            "snippet": "子弹库战国帛书《四时令》回归祖国-12月26日，国家文物局在北京召开新闻发布会，宣布流失美国80年的子弹库战国帛书第一卷《四时令》已回归祖国。"
+          }
+        ],
+        "key": "e84",
+        "summary": "据新华社报道，12月26日国家文物局在北京召开新闻发布会，宣布流失美国80年的子弹库战国帛书第一卷《四时令》已回归祖国。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "新华社"
+        ],
+        "latest_time": "12-26 15:54"
+      }
+    ]
+  },
+  "category_order": [
+    "news",
+    "business",
+    "technology",
+    "health",
+    "earth",
+    "society",
+    "sports",
+    "culture"
+  ],
+  "category_labels": {
+    "news": "时政国际",
+    "business": "财经",
+    "technology": "科技",
+    "health": "健康",
+    "earth": "环境与地球",
+    "society": "社会",
+    "sports": "体育",
+    "culture": "文化"
+  },
+  "keyword_hits": [
+    {
+      "key": "e61",
+      "title_zh": "美国拟收紧出口管制 能否阻断中国AI芯片",
+      "sources": [
+        "半岛电视台"
+      ]
+    },
+    {
+      "key": "e70",
+      "title_zh": "健康中国建设加速 目标人均预期寿命80岁",
+      "sources": [
+        "央视网",
+        "人民日报"
+      ]
+    }
+  ],
+  "keywords": [
+    "人工智能",
+    "芯片",
+    "关税",
+    "金融",
+    "健康",
+    "地球"
+  ],
+  "weekly": [
+    {
+      "date": "2026-12-26",
+      "title": "中共中央政治局召开民主生活会"
+    }
+  ],
+  "errors": []
+}
