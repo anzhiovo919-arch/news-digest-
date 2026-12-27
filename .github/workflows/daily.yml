@@ -56,7 +56,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Push to WeChat
-        if:always()
+        if: always()
         env:
           WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
           WXPUSHER_UID: ${{ secrets.WXPUSHER_UID }}
