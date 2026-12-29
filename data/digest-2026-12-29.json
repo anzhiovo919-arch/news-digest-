@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "title": "每日简报 · 12月29日",
   "weekend": false,
-  "generated_at": "2026-12-29T13:25+08:00",
+  "generated_at": "2026-12-29T14:17+08:00",
   "window_start": "12-28 08:00",
   "window_end": "12-29 08:00",
   "raw_count": 733,
@@ -10,148 +10,33 @@
   "source_count": 9,
   "top": [
     {
-      "key": "e1",
-      "title_zh": "美国对古巴发动军事打击，特朗普称行动完全成功"
+      "key": "e2",
+      "title_zh": "国际社会谴责美国袭击古巴 多国爆发抗议"
     },
     {
-      "key": "e2",
-      "title_zh": "国际社会谴责美国袭击古巴，多国爆发抗议"
+      "key": "e1",
+      "title_zh": "美国对古巴发动军事打击 特朗普称行动成功"
     },
     {
       "key": "e3",
-      "title_zh": "美对古巴打击合法性受质疑，民主党寻求限制战争权"
+      "title_zh": "美国袭击古巴致美洲航班中断 多家航司调整航线"
     },
     {
-      "key": "e4",
-      "title_zh": "美国袭击古巴波及国际航班，多家航司调整航线"
+      "key": "e15",
+      "title_zh": "加沙战争死亡人数达7.5万 停火下日常生活艰难"
     },
     {
-      "key": "e9",
-      "title_zh": "以色列对加沙战争死亡人数达7.5万"
+      "key": "e52",
+      "title_zh": "李强出席澜沧江—湄公河合作第五次领导人会议"
     }
   ],
   "categories": {
     "news": [
       {
-        "title_zh": "美国对古巴发动军事打击，特朗普称行动完全成功",
+        "title_zh": "国际社会谴责美国袭击古巴 多国爆发抗议",
         "category": "news",
         "importance": 5,
         "items": [
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
-            "published_at": "2026-12-29T06:32:06+08:00",
-            "snippet": "中新社华盛顿12月28日电 (记者 沙晗汀)美国总统特朗普当地时间28日表示，美国军方当天已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动取得“完全成功”。"
-          },
-          {
-            "source": "ap",
-            "source_label": "美联社",
-            "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRU1najFWTkRBQWcycEp5MHUwcnMtaG1RSkEtZHB6eVhPVUZUY3ZBUk0ySzZaRFhDVjFlczBDNF96VG5ESUFsWnFvY2RxNHNNZ2lTOHJQcXAySUROekdPXzJaZ1p5X2c3ZE5mSGdVSHlYZ3NrVGV6dG1WX0NnaGVneTZzR09oSkQwMUJINURKd1ZMUDRYT3c?oc=5",
-            "published_at": "2026-12-29T07:09:00+08:00",
-            "snippet": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict &nbsp;&nbsp; AP News"
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-            "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-            "published_at": "2026-12-29T03:50:09+08:00",
-            "snippet": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he de"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Why has the US launched an attack on Cuba?",
-            "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-28T22:19:07+08:00",
-            "snippet": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
-          },
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-            "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-            "published_at": "2026-12-29T05:57:04+08:00",
-            "snippet": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security."
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-            "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-28T20:07:00+08:00",
-            "snippet": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-29T04:14:24+08:00",
-            "snippet": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow."
-          },
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
-            "published_at": "2026-12-28T23:11:30+08:00",
-            "snippet": "中新网12月28日电 综合外媒报道，古巴外长罗德里格斯28日表示，在美国袭击古巴这“卑鄙的军事侵略”之前、期间、之后，古巴没有与美国政府进行任何谈判。"
-          },
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
-            "published_at": "2026-12-28T23:16:07+08:00",
-            "snippet": "中新社北京12月28日电 综合消息：古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。他强调，古巴从未采购或研制用于攻击美国领土的进攻性武器，今后也不会这样做。"
-          },
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "古巴可能对美做出哪些军事回应？",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
-            "published_at": "2026-12-28T23:51:51+08:00",
-            "snippet": "中新网12月28日电(记者 刁炜)据报道，在遭到美军空袭后，古巴武装力量进入全面战备状态，古方还宣布将予以军事回应。"
-          },
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "Why did Trump strike Cuba now?",
-            "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-            "published_at": "2026-12-29T06:34:25+08:00",
-            "snippet": "The Trump administration&#039;s latest move builds on an ongoing US campaign against Havana."
-          }
-        ],
-        "key": "e1",
-        "summary": "美国总统特朗普称美军对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动“完全成功”，并称古巴构成“直接威胁”。古巴外长罗德里格斯称这是“卑鄙的军事侵略”，强调袭击前后古巴未与美国谈判；古巴国家主席迪亚斯-卡内尔否认美方指控，称古巴从未采购或研制用于攻击美国领土的进攻性武器。古巴武装力量进入全面战备状态。",
-        "angle": "中国新闻网侧重古巴官方回应与军事动向；BBC侧重袭击原因及哈瓦那目击者反应；半岛电视台侧重特朗普讲话要点与袭击时机；卫报侧重特朗普辩护；美联社侧重共和党忠诚度。",
-        "n_sources": 5,
-        "sources": [
-          "中国新闻网",
-          "美联社",
-          "卫报",
-          "BBC",
-          "半岛电视台"
-        ],
-        "latest_time": "12-29 07:09"
-      },
-      {
-        "title_zh": "国际社会谴责美国袭击古巴，多国爆发抗议",
-        "category": "news",
-        "importance": 5,
-        "items": [
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "联合国秘书长谴责美国袭击古巴",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
-            "published_at": "2026-12-29T06:27:00+08:00",
-            "snippet": "中新社联合国12月28日电 联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴，呼吁各方保持最大限度克制。"
-          },
           {
             "source": "chinanews",
             "source_label": "中国新闻网",
@@ -159,6 +44,14 @@
             "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
             "published_at": "2026-12-29T06:32:36+08:00",
             "snippet": "中新社布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，避免军事行动进一步升级。"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "联合国秘书长谴责美国袭击古巴",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+            "published_at": "2026-12-29T06:27:00+08:00",
+            "snippet": "中新社联合国12月28日电 联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴，呼吁各方保持最大限度克制。"
           },
           {
             "source": "ap",
@@ -179,14 +72,6 @@
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-            "published_at": "2026-12-29T04:02:43+08:00",
-            "snippet": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after"
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
             "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
             "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
             "published_at": "2026-12-29T06:24:45+08:00",
@@ -201,47 +86,20 @@
             "snippet": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international"
           },
           {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+            "published_at": "2026-12-29T04:02:43+08:00",
+            "snippet": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after"
+          },
+          {
             "source": "bbc",
             "source_label": "BBC",
             "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
             "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
             "published_at": "2026-12-29T05:49:34+08:00",
             "snippet": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\"."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-            "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-            "published_at": "2026-12-29T01:16:46+08:00",
-            "snippet": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking"
-          }
-        ],
-        "key": "e2",
-        "summary": "美国袭击古巴后，联合国秘书长古特雷斯谴责袭击并呼吁各方保持最大限度克制，欧盟呼吁迅速缓和局势、避免军事行动进一步升级。多国爆发支持古巴的抗议活动，澳大利亚有抗议集会计划，绿党领袖谴责袭击，澳总理表示不支持袭击但未“谴责”；英国表达“关切”但未谴责，跨党派议员敦促伯纳姆谴责；伊朗称美方袭击是特朗普无视国际法的又一例证。",
-        "angle": "中国新闻网侧重联合国与欧盟表态；美联社、半岛电视台侧重全球抗议；卫报侧重澳大利亚与英国政界反应；BBC侧重英国议员施压。",
-        "n_sources": 5,
-        "sources": [
-          "中国新闻网",
-          "美联社",
-          "半岛电视台",
-          "卫报",
-          "BBC"
-        ],
-        "latest_time": "12-29 07:00"
-      },
-      {
-        "title_zh": "美对古巴打击合法性受质疑，民主党寻求限制战争权",
-        "category": "news",
-        "importance": 4,
-        "items": [
-          {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "Explainer: Is the US attack on Cuba legal?",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-            "published_at": "2026-12-29T06:48:22+08:00",
-            "snippet": "Explainer: Is the US attack on Cuba legal? &nbsp;&nbsp; Reuters"
           },
           {
             "source": "aljazeera",
@@ -262,10 +120,94 @@
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-            "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-            "published_at": "2026-12-29T03:30:29+08:00",
-            "snippet": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Hav"
+            "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+            "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+            "published_at": "2026-12-29T01:16:46+08:00",
+            "snippet": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking"
+          }
+        ],
+        "key": "e2",
+        "summary": "美国袭击古巴后，联合国秘书长古特雷斯谴责袭击并呼吁各方保持最大限度克制，欧盟呼吁迅速缓和局势、避免军事行动升级。澳大利亚总理表示不支持袭击但未谴责，英国表达“关切”而未谴责。多国爆发支持古巴的抗议，美国民主党人寻求限制特朗普战争权力。",
+        "angle": "中国新闻网侧重联合国与欧盟表态；卫报侧重澳英政界反应与抗议；半岛电视台侧重全球反应与法律专家意见；路透社侧重美国民主党动向；美联社侧重全球示威",
+        "n_sources": 6,
+        "sources": [
+          "中国新闻网",
+          "美联社",
+          "半岛电视台",
+          "卫报",
+          "BBC",
+          "路透社"
+        ],
+        "latest_time": "12-29 07:00"
+      },
+      {
+        "title_zh": "美国对古巴发动军事打击 特朗普称行动成功",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+            "published_at": "2026-12-29T06:32:06+08:00",
+            "snippet": "中新社华盛顿12月28日电 (记者 沙晗汀)美国总统特朗普当地时间28日表示，美国军方当天已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动取得“完全成功”。"
+          },
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRU1najFWTkRBQWcycEp5MHUwcnMtaG1RSkEtZHB6eVhPVUZUY3ZBUk0ySzZaRFhDVjFlczBDNF96VG5ESUFsWnFvY2RxNHNNZ2lTOHJQcXAySUROekdPXzJaZ1p5X2c3ZE5mSGdVSHlYZ3NrVGV6dG1WX0NnaGVneTZzR09oSkQwMUJINURKd1ZMUDRYT3c?oc=5",
+            "published_at": "2026-12-29T07:09:00+08:00",
+            "snippet": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Why did Trump strike Cuba now?",
+            "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+            "published_at": "2026-12-29T06:34:25+08:00",
+            "snippet": "The Trump administration&#039;s latest move builds on an ongoing US campaign against Havana."
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+            "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+            "published_at": "2026-12-29T05:57:04+08:00",
+            "snippet": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+            "published_at": "2026-12-29T03:50:09+08:00",
+            "snippet": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he de"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Why has the US launched an attack on Cuba?",
+            "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-28T22:19:07+08:00",
+            "snippet": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+            "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-28T20:07:00+08:00",
+            "snippet": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T04:14:24+08:00",
+            "snippet": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow."
           },
           {
             "source": "bbc",
@@ -274,22 +216,47 @@
             "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
             "published_at": "2026-12-28T22:47:15+08:00",
             "snippet": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "古巴可能对美做出哪些军事回应？",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
+            "published_at": "2026-12-28T23:51:51+08:00",
+            "snippet": "中新网12月28日电(记者 刁炜)据报道，在遭到美军空袭后，古巴武装力量进入全面战备状态，古方还宣布将予以军事回应。"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
+            "published_at": "2026-12-28T23:11:30+08:00",
+            "snippet": "中新网12月28日电 综合外媒报道，古巴外长罗德里格斯28日表示，在美国袭击古巴这“卑鄙的军事侵略”之前、期间、之后，古巴没有与美国政府进行任何谈判。"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+            "published_at": "2026-12-28T23:16:07+08:00",
+            "snippet": "中新社北京12月28日电 综合消息：古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。他强调，古巴从未采购或研制用于攻击美国领土的进攻性武器，今后也不会这样做。"
           }
         ],
-        "key": "e3",
-        "summary": "美国对古巴打击的合法性受到质疑。路透社发布解释性报道讨论袭击是否合法，并报道民主党人寻求限制特朗普战争权力；半岛电视台称专家认为袭击违反美国国内法和国际法，国会民主党人誓言采取行动；卫报称特朗普关于古巴无人机构成威胁的说法并非人人信服，鲜有迹象显示哈瓦那对美国构成迫在眉睫的危险；BBC援引分析人士称美方分享的古巴无人机照片“令人失望”。",
-        "angle": "路透社侧重法律解释与战争权力；半岛电视台侧重专家与民主党反应；卫报侧重威胁说法争议；BBC侧重无人机照片分析。",
-        "n_sources": 4,
+        "key": "e1",
+        "summary": "美国总统特朗普称美军对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动“完全成功”，并称古巴构成“直接威胁”。古巴国家主席否认美方指控，外长称这是“卑鄙的军事侵略”，古巴武装力量进入全面战备。哈瓦那目击者称听到无人机和爆炸声。",
+        "angle": "中国新闻网侧重古巴官方回应与战备；BBC侧重袭击原因、目击者反应及威胁证据质疑；半岛电视台侧重行动时机与讲话要点；卫报侧重特朗普辩护；美联社侧重共和党忠诚度",
+        "n_sources": 5,
         "sources": [
-          "路透社",
+          "中国新闻网",
+          "美联社",
           "半岛电视台",
           "卫报",
           "BBC"
         ],
-        "latest_time": "12-29 06:48"
+        "latest_time": "12-29 07:09"
       },
       {
-        "title_zh": "美国袭击古巴波及国际航班，多家航司调整航线",
+        "title_zh": "美国袭击古巴致美洲航班中断 多家航司调整航线",
         "category": "news",
         "importance": 4,
         "items": [
@@ -310,9 +277,9 @@
             "snippet": "中新网北京12月28日电 哈瓦那消息：综合路透社、法新社报道，包括德国汉莎航空和美国航空在内的多家航空公司28日取消了飞往古巴的航班，或宣布将避开古巴领空。当天早些时候，美国对古巴发动军事袭击，古巴航空运输受到干扰。"
           }
         ],
-        "key": "e4",
+        "key": "e3",
         "summary": "美国对古巴发动军事袭击后，古巴航空运输受到干扰，美洲地区航班出现连锁中断。包括德国汉莎航空和美国航空在内的多家航空公司取消飞往古巴的航班，或宣布将避开古巴领空。",
-        "angle": "美联社侧重美洲航班连锁中断；中国新闻网侧重多家航司取消或调整古巴航线。",
+        "angle": "美联社侧重美洲航班中断的连锁影响；中国新闻网侧重多家航司调整古巴航线",
         "n_sources": 2,
         "sources": [
           "美联社",
@@ -321,7 +288,7 @@
         "latest_time": "12-29 07:52"
       },
       {
-        "title_zh": "以色列对加沙战争死亡人数达7.5万",
+        "title_zh": "加沙战争死亡人数达7.5万 停火下日常生活艰难",
         "category": "news",
         "importance": 4,
         "items": [
@@ -342,20 +309,68 @@
             "snippet": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing "
           }
         ],
-        "key": "e9",
-        "summary": "半岛电视台报道，一名巴勒斯坦人被杀后，以色列对加沙战争自2023年10月以来的死亡人数达到7.5万。卫报简报则聚焦加沙日常生活，称当地居民表示“感觉不像停火”，并描述在以色列军事行动背景下普通人为生存而挣扎。",
-        "angle": "半岛电视台侧重死亡人数统计；卫报侧重加沙居民日常生活与停火感受。",
+        "key": "e15",
+        "summary": "半岛电视台报道，加沙战争死亡人数达到7.5万名巴勒斯坦人。卫报则关注停火下加沙居民的日常生活，一名居民表示“感觉不像停火”。",
+        "angle": "半岛电视台侧重死亡人数统计；卫报侧重停火下加沙民众的日常生活现实。",
         "n_sources": 2,
         "sources": [
           "半岛电视台",
           "卫报"
         ],
         "latest_time": "12-29 05:59"
+      },
+      {
+        "title_zh": "李强出席澜沧江—湄公河合作第五次领导人会议",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "李强出席澜沧江—湄公河合作第五次领导人会议",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200473.html",
+            "published_at": "2026-12-29T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "澜沧江—湄公河合作第五次领导人会议桂林宣言",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200479.html",
+            "published_at": "2026-12-29T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "李强分别会见泰国总理阿努廷、越南总理黎明兴、老挝总理沙伦赛",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200480.html",
+            "published_at": "2026-12-29T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
+            "published_at": "2026-12-29T00:17:29+08:00",
+            "snippet": "澜沧江-湄公河合作第五次领导人会议于12月27日至29日在广西桂林举行。28日，会议通过《桂林宣言》等9份成果文件。"
+          }
+        ],
+        "key": "e52",
+        "summary": "人民日报报道，李强出席澜沧江—湄公河合作第五次领导人会议，会议发表桂林宣言，李强分别会见泰国总理阿努廷、越南总理黎明兴、老挝总理沙伦赛。中新网称会议于12月27日至29日在广西桂林举行，28日通过《桂林宣言》等9份成果文件，并聚焦澜湄合作迈向2.0、六国共启金色新十年。",
+        "angle": "人民日报侧重会议出席、宣言及双边会见；中新网侧重会议时间地点、成果文件数量与“金色新十年”主题。",
+        "n_sources": 2,
+        "sources": [
+          "人民日报",
+          "中国新闻网"
+        ],
+        "latest_time": "12-29 05:00"
       }
     ],
     "business": [
       {
-        "title_zh": "美国袭击古巴后全球股市承压，美元走强",
+        "title_zh": "美国袭击古巴后全球股市承压 美元走强",
         "category": "business",
         "importance": 4,
         "items": [
@@ -366,79 +381,62 @@
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
             "published_at": "2026-12-29T05:58:25+08:00",
             "snippet": "World stocks under pressure, dollar gains after US strike on Cuba &nbsp;&nbsp; Reuters"
-          },
-          {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "US stock bull market under pressure as 2027 kicks off",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-            "published_at": "2026-12-29T06:43:11+08:00",
-            "snippet": "US stock bull market under pressure as 2027 kicks off &nbsp;&nbsp; Reuters"
           }
         ],
-        "key": "e5",
-        "summary": "美国袭击古巴后，全球股市承压，美元走强。路透社另报道美国股市牛市在2027年开局之际面临压力。",
+        "key": "e4",
+        "summary": "美国对古巴发动军事打击后，全球股市承压，美元走强。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "路透社"
         ],
-        "latest_time": "12-29 06:43"
+        "latest_time": "12-29 05:58"
       },
       {
-        "title_zh": "加快动能转换，推动经济转型发展",
+        "title_zh": "“十五五”期间汽车行业将制修订超1000项标准",
         "category": "business",
         "importance": 3,
         "items": [
           {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "加快动能转换，推动经济转型发展（稳中求进，做好2027年经济工作）",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200472.html",
-            "published_at": "2026-12-29T05:00:00+08:00",
-            "snippet": ""
-          },
-          {
-            "source": "xinhua",
-            "source_label": "新华社",
-            "title": "2026中国经济回眸丨激发“进”的动能",
-            "url": "https://www.news.cn/fortune/20261228/b28ff2a623b145f9952135a89cc8dde9/c.html",
-            "published_at": "2026-12-28T16:35:38+08:00",
-            "snippet": "2026中国经济回眸丨激发“进”的动能-"
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "“十五五”期间我国汽车行业将制修订超1000项标准",
+            "url": "https://news.cctv.com/2026/12/29/ARTIUTNFUfSOIUND73yhKBL9261229.shtml",
+            "published_at": "2026-12-29T07:35:36+08:00",
+            "snippet": "记者12月28日从工业和信息化部获悉，全国汽车标准化技术委员会近日发布了《汽车行业“十五五”技术标准体系建设方案》，提出了未来五年汽车标准化的具体目标。"
           }
         ],
         "key": "e36",
-        "summary": "人民日报刊发文章，围绕加快动能转换、推动经济转型发展，谈做好2027年经济工作；新华社推出“2026中国经济回眸”系列报道，聚焦激发“进”的动能。",
-        "angle": "人民日报侧重2027年经济工作部署；新华社侧重2026年经济回眸与动能激发。",
-        "n_sources": 2,
+        "summary": "工业和信息化部获悉，全国汽车标准化技术委员会近日发布《汽车行业“十五五”技术标准体系建设方案》，提出未来五年汽车标准化具体目标，“十五五”期间我国汽车行业将制修订超1000项标准。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "人民日报",
-          "新华社"
+          "央视网"
         ],
-        "latest_time": "12-29 05:00"
+        "latest_time": "12-29 07:35"
       },
       {
-        "title_zh": "2025年国内生产总值最终核实为1400573亿元",
+        "title_zh": "明年起936项商品实施低于最惠国税率的进口暂定税率",
         "category": "business",
         "importance": 3,
         "items": [
           {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "2025年国内生产总值最终核实为1400573亿元",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200476.html",
-            "published_at": "2026-12-29T05:00:00+08:00",
-            "snippet": ""
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "明年起我国将对936项商品实施低于最惠国税率的进口暂定税率",
+            "url": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml",
+            "published_at": "2026-12-29T07:06:21+08:00",
+            "snippet": "国务院关税税则委员会12月28日发布《2027年关税调整方案》，从明年1月1日起，我国将对936项商品实施低于最惠国税率的进口暂定税率，数量与2026年基本持平。"
           }
         ],
-        "key": "e35",
-        "summary": "人民日报报道，2025年国内生产总值最终核实为1400573亿元。报道未提供更多核实口径或分项数据。",
+        "key": "e37",
+        "summary": "国务院关税税则委员会12月28日发布《2027年关税调整方案》，从明年1月1日起，我国将对936项商品实施低于最惠国税率的进口暂定税率，数量与2026年基本持平。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "人民日报"
+          "央视网"
         ],
-        "latest_time": "12-29 05:00"
+        "latest_time": "12-29 07:06"
       }
     ],
     "technology": [
@@ -464,9 +462,9 @@
             "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
           }
         ],
-        "key": "e51",
-        "summary": "新加坡就与英伟达AI芯片走私相关的案件起诉Megaspeed。此前有消息称英伟达CEO黄仁勋与一名被指为中国间谍的女性有婚外情，相关审查随之加强。",
-        "angle": "卫报侧重案件与黄仁勋婚外情传闻的关联；BBC侧重新加坡成为首个就此起诉Megaspeed的国家。",
+        "key": "e32",
+        "summary": "据《卫报》和BBC报道，新加坡就与英伟达AI芯片走私相关的案件起诉Megaspeed。该公司因涉嫌芯片走私及一名前高管与英伟达CEO黄仁勋的婚外情而受到审查。",
+        "angle": "卫报侧重提及黄仁勋婚外情与涉嫌中国间谍的关联；BBC侧重新加坡成为首个起诉Megaspeed的国家。",
         "n_sources": 2,
         "sources": [
           "卫报",
@@ -488,8 +486,8 @@
             "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
           }
         ],
-        "key": "e52",
-        "summary": "特朗普表示不会签署严格限制AI芯片出口的法案，称该法案会损害美中关系，但仍允许其在不经其签署的情况下推进。",
+        "key": "e33",
+        "summary": "特朗普表示不会签署严格限制AI芯片出口的法案，称该法案会损害美国与中国的关系，但仍允许法案在没有其签署的情况下继续推进。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -498,18 +496,10 @@
         "latest_time": "12-28 16:29"
       },
       {
-        "title_zh": "回眸2026：中国科技的四重跃迁",
+        "title_zh": "2026中国科技从蓝图擘画到工期推进",
         "category": "technology",
         "importance": 2,
         "items": [
-          {
-            "source": "cctv",
-            "source_label": "央视网",
-            "title": "回眸2026 中国科技的四重跃迁",
-            "url": "https://news.cctv.com/2026/12/29/ARTIXa5chScie9xM6gMfCrrH261229.shtml",
-            "published_at": "2026-12-29T06:53:31+08:00",
-            "snippet": "这一年，一个个首套、首发、首次，让我们不断感受到中国科技创新发展的活力。但如果仔细回味，你会发现，这一年的科技发展，其实有着耐人寻味的深层变化。"
-          },
           {
             "source": "xinhua",
             "source_label": "新华社",
@@ -517,22 +507,30 @@
             "url": "https://www.news.cn/tech/20261228/e15d116f4e724f8094c11a18e1196f43/c.html",
             "published_at": "2026-12-28T20:46:05+08:00",
             "snippet": "科学与健康丨2026中国科技从蓝图擘画到工期推进-"
+          },
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "回眸2026 中国科技的四重跃迁",
+            "url": "https://news.cctv.com/2026/12/29/ARTIXa5chScie9xM6gMfCrrH261229.shtml",
+            "published_at": "2026-12-29T06:53:31+08:00",
+            "snippet": "这一年，一个个首套、首发、首次，让我们不断感受到中国科技创新发展的活力。但如果仔细回味，你会发现，这一年的科技发展，其实有着耐人寻味的深层变化。"
           }
         ],
-        "key": "e55",
-        "summary": "央视网与新华社回顾2026年中国科技发展，提到首套、首发、首次等成果，并称科技发展呈现深层变化，从蓝图擘画走向工期推进。",
-        "angle": "央视网侧重“四重跃迁”与首套首发首次；新华社侧重从蓝图擘画到工期推进。",
+        "key": "e60",
+        "summary": "新华社“科学与健康”栏目报道2026中国科技从蓝图擘画到工期推进；央视网回眸2026，称中国科技实现四重跃迁，指出这一年出现一个个首套、首发、首次，科技发展有耐人寻味的深层变化。",
+        "angle": "新华社侧重从蓝图擘画到工期推进的进程；央视网侧重“四重跃迁”与首套、首发、首次等变化。",
         "n_sources": 2,
         "sources": [
-          "央视网",
-          "新华社"
+          "新华社",
+          "央视网"
         ],
         "latest_time": "12-29 06:53"
       }
     ],
     "health": [
       {
-        "title_zh": "科学家称减肥药或可延缓衰老进程",
+        "title_zh": "研究称减肥药或可延缓衰老进程",
         "category": "health",
         "importance": 3,
         "items": [
@@ -545,8 +543,8 @@
             "snippet": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medicatio"
           }
         ],
-        "key": "e59",
-        "summary": "卫报报道，科学家称减肥药物可能延缓衰老进程。动物研究显示，GLP-1类药物对预期寿命的影响独立于其减少体重的能力。报道指出，减肥药物已改变医疗领域。",
+        "key": "e28",
+        "summary": "据《卫报》报道，科学家表示，动物研究显示GLP-1类减肥药对预期寿命的影响独立于其减少体重的能力，或可延缓衰老进程。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -555,32 +553,32 @@
         "latest_time": "12-28 19:00"
       },
       {
-        "title_zh": "拜耳将恢复英国患者早期获取抗癌药物计划",
+        "title_zh": "英国乡村临终关怀不足 家属每日通勤六小时",
         "category": "health",
         "importance": 2,
         "items": [
           {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-            "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-            "published_at": "2026-12-28T22:22:56+08:00",
-            "snippet": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from t"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "I travelled six hours a day to watch my husband die",
+            "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T05:34:45+08:00",
+            "snippet": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says."
           }
         ],
-        "key": "e58",
-        "summary": "卫报报道，拜耳表示将恢复一项让英国患者更早获得抗癌药物的计划。报道称，此举是在英国财政部决定取消对免费“创新治疗”征税之后作出的，英国正寻求吸引制药投资。",
+        "key": "e26",
+        "summary": "BBC报道称，英国乡村地区临终关怀不足，Eileen Jones表示，由于乡村医院缺乏临终护理，她每天需通勤六小时才能陪伴丈夫走完生命最后阶段。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "卫报"
+          "BBC"
         ],
-        "latest_time": "12-28 22:22"
+        "latest_time": "12-29 05:34"
       }
     ],
     "earth": [
       {
-        "title_zh": "强大气河流将连续袭击加州，带来暴雨暴雪",
+        "title_zh": "大气河流将给加州带来持续风暴天气",
         "category": "earth",
         "importance": 3,
         "items": [
@@ -593,8 +591,8 @@
             "snippet": "Barrage of storms predicted to bring intense rain and snow across the state, raising the risk of flooding and mudslides California will get drenched again this week as a series of powerful storms are predicted to wallop the state, with intense rain and snow forecasted for days, creating risks of flo"
           }
         ],
-        "key": "e65",
-        "summary": "卫报报道，强大气河流将连续袭击加州，带来“持续不断”的暴风雨天气。预计多轮风暴将给全州带来强降雨和降雪，并提高洪水和泥石流的风险。",
+        "key": "e77",
+        "summary": "卫报报道，强大气河流将给加州带来持续风暴天气。预计一系列风暴将给全州带来强降雨和降雪，并提高洪水和泥石流的风险。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -616,8 +614,8 @@
             "snippet": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s excep"
           }
         ],
-        "key": "e66",
-        "summary": "卫报报道，克什米尔地区极端降雪已造成至少九人死亡。报道称降雪量最高达两米，并引发雪崩和落石；同时日本北部的大雪也造成大范围交通与生活干扰。",
+        "key": "e78",
+        "summary": "卫报报道，克什米尔地区极端降雪已造成至少9人死亡。多达2米的积雪引发雪崩和落石；同时，日本北部的大雪也造成大范围干扰。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -628,7 +626,7 @@
     ],
     "society": [
       {
-        "title_zh": "加州锡克教寺庙枪击致1死5伤，警方称非仇恨犯罪",
+        "title_zh": "美国加州锡克教寺庙枪击致1死5伤",
         "category": "society",
         "importance": 3,
         "items": [
@@ -657,9 +655,9 @@
             "snippet": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
           }
         ],
-        "key": "e7",
-        "summary": "美国加州一处锡克教寺庙发生枪击事件，造成1人死亡、5人受伤。警方表示没有证据表明这是基于信仰的仇恨犯罪；当局称事件是孤立的，公共安全不存在持续威胁。",
-        "angle": "美联社侧重警方称无信仰仇恨犯罪证据；路透社侧重伤亡数字；半岛电视台侧重当局称袭击“有针对性”且事件孤立。",
+        "key": "e5",
+        "summary": "美国加州一处锡克教寺庙发生枪击事件，造成1人死亡、5人受伤。警方称没有证据表明这是基于信仰的仇恨犯罪，并将事件描述为孤立事件，表示公共安全没有持续威胁。",
+        "angle": "美联社侧重警方称无信仰仇恨犯罪证据；路透社侧重伤亡数字；半岛电视台侧重称袭击为“有针对性的”并称事件孤立",
         "n_sources": 3,
         "sources": [
           "美联社",
@@ -669,7 +667,7 @@
         "latest_time": "12-29 07:29"
       },
       {
-        "title_zh": "日本处决一名在养老院杀害19人的男子",
+        "title_zh": "日本处决养老院持刀杀害19人案凶手",
         "category": "society",
         "importance": 3,
         "items": [
@@ -682,8 +680,8 @@
             "snippet": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
           }
         ],
-        "key": "e16",
-        "summary": "BBC报道，日本处决了两名男子，其中一人因在养老院刺死19人而被判刑，这是日本最严重的大规模杀人案之一。",
+        "key": "e20",
+        "summary": "据BBC报道，日本处决了两名男子，其中一人因在一家养老院持刀杀害19人而被判刑，该案是日本最严重的大规模杀人案之一。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -707,8 +705,8 @@
             "snippet": "追光丨2026体育名场面，哪一个是你的年度记忆？-"
           }
         ],
-        "key": "e82",
-        "summary": "新华社推出“追光”栏目，回顾2026年体育赛场上的名场面，邀请读者从中选出属于自己的年度记忆。",
+        "key": "e62",
+        "summary": "新华社“追光”栏目推出2026体育名场面年度记忆，回顾这一年的体育精彩瞬间，并邀请读者选出自己的年度记忆。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -741,7 +739,7 @@
   },
   "keyword_hits": [
     {
-      "key": "e51",
+      "key": "e32",
       "title_zh": "新加坡就英伟达AI芯片走私案起诉Megaspeed",
       "sources": [
         "卫报",
@@ -749,10 +747,25 @@
       ]
     },
     {
-      "key": "e52",
+      "key": "e33",
       "title_zh": "特朗普称不会签署严格限制AI芯片出口的法案",
       "sources": [
         "BBC"
+      ]
+    },
+    {
+      "key": "e37",
+      "title_zh": "明年起936项商品实施低于最惠国税率的进口暂定税率",
+      "sources": [
+        "央视网"
+      ]
+    },
+    {
+      "key": "e60",
+      "title_zh": "2026中国科技从蓝图擘画到工期推进",
+      "sources": [
+        "新华社",
+        "央视网"
       ]
     }
   ],
