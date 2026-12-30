@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-30",
+  "title": "每日简报 · 12月30日",
+  "weekend": false,
+  "generated_at": "2026-12-30T10:44+08:00",
+  "window_start": "12-29 08:00",
+  "window_end": "12-30 08:00",
+  "raw_count": 737,
+  "total_events": 18,
+  "source_count": 7,
+  "top": [
+    {
+      "key": "e1",
+      "title_zh": "美国对古巴发动军事打击 安理会紧急开会"
+    },
+    {
+      "key": "e18",
+      "title_zh": "美国东海岸东北风暴致3死 西海岸强风暴来袭"
+    },
+    {
+      "key": "e4",
+      "title_zh": "朝鲜领导人称将扩充核武库并谴责美打击古巴"
+    },
+    {
+      "key": "e6",
+      "title_zh": "泽连斯基警告俄或在新年夜发动大规模导弹袭击"
+    },
+    {
+      "key": "e7",
+      "title_zh": "特朗普称俄乌将交换1400名战俘并新年停火"
+    }
+  ],
+  "categories": {
+    "news": [
+      {
+        "title_zh": "美国对古巴发动军事打击 安理会紧急开会",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "中方在安理会强烈谴责美国军事打击古巴",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
+            "published_at": "2026-12-30T06:38:07+08:00",
+            "snippet": "中新社联合国12月29日电 联合国安理会29日举行古巴局势紧急公开会。中国常驻联合国代表傅聪在会上发言，强烈谴责美国对古巴发动军事打击。"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "US isolated as UN security council members condemn attack on Cuba",
+            "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+            "published_at": "2026-12-30T05:44:29+08:00",
+            "snippet": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international la"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "联合国安理会就古巴局势举行紧急会议",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756926.shtml",
+            "published_at": "2026-12-29T23:10:53+08:00",
+            "snippet": "新华社快讯：联合国安理会29日就古巴局势举行紧急会议。"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T03:26:38+08:00",
+            "snippet": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "US strike on Havana in maps and images",
+            "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T21:34:52+08:00",
+            "snippet": "Satellite images showed at least one building had been almost entirely destroyed."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+            "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T02:35:25+08:00",
+            "snippet": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "How the rivalry between the US and Cuba began",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T23:02:48+08:00",
+            "snippet": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades."
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Why has Trump attacked Cuba now?",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+            "published_at": "2026-12-30T04:42:46+08:00",
+            "snippet": "Western allies say the US strike violates international law."
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
+            "published_at": "2026-12-30T01:27:28+08:00",
+            "snippet": "离天堂太远，离美国太近。"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+            "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+            "published_at": "2026-12-30T05:44:57+08:00",
+            "snippet": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+            "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T05:34:32+08:00",
+            "snippet": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "How Americans feel about Cuba strikes",
+            "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T23:03:20+08:00",
+            "snippet": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict."
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+            "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+            "published_at": "2026-12-30T07:44:52+08:00",
+            "snippet": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack."
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+            "published_at": "2026-12-30T04:01:36+08:00",
+            "snippet": "From Japan to Canada, protesters have rallied against US air strikes on Cuba."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+            "published_at": "2026-12-30T04:16:21+08:00",
+            "snippet": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers o"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+            "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+            "published_at": "2026-12-30T02:57:39+08:00",
+            "snippet": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” D"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T23:51:58+08:00",
+            "snippet": "The prime minister says the UK government has not seen evidence that would justify the US's military action."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+            "published_at": "2026-12-30T02:55:49+08:00",
+            "snippet": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted skeptically th"
+          },
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5",
+            "published_at": "2026-12-30T07:32:51+08:00",
+            "snippet": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Cuba arrests dissident hours after US attack, activist group says",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
+            "published_at": "2026-12-30T06:37:57+08:00",
+            "snippet": "Cuba arrests dissident hours after US attack, activist group says &nbsp;&nbsp; Reuters"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+            "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+            "published_at": "2026-12-30T01:22:00+08:00",
+            "snippet": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, acco"
+          }
+        ],
+        "key": "e1",
+        "summary": "联合国安理会29日就古巴局势举行紧急公开会，中国常驻联合国代表傅聪强烈谴责美国对古巴发动军事打击。卫报称美国在安理会遭孤立，盟友及其他大国谴责袭击违反国际法。BBC报道特朗普称美方打击哈瓦那海军设施，卫星图像显示至少一栋建筑几乎被完全摧毁。半岛电视台关注西方盟友称袭击违反国际法。",
+        "angle": "中新社侧重中方谴责与安理会会议；卫报侧重美方孤立及英国、民主党反应；BBC侧重袭击细节与背景；半岛电视台侧重原因、官员角色与抗议；美联社、路透社分别关注特朗普表态与古巴逮捕异见者。",
+        "n_sources": 6,
+        "sources": [
+          "中国新闻网",
+          "卫报",
+          "BBC",
+          "半岛电视台",
+          "美联社",
+          "路透社"
+        ],
+        "latest_time": "12-30 07:44"
+      },
+      {
+        "title_zh": "朝鲜领导人称将扩充核武库并谴责美打击古巴",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
+            "published_at": "2026-12-30T07:34:00+08:00",
+            "snippet": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike &nbsp;&nbsp; AP News"
+          }
+        ],
+        "key": "e4",
+        "summary": "美联社报道，朝鲜领导人誓言扩充核武库，并谴责美国对古巴的打击。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "美联社"
+        ],
+        "latest_time": "12-30 07:34"
+      },
+      {
+        "title_zh": "泽连斯基警告俄或在新年夜发动大规模导弹袭击",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+            "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+            "published_at": "2026-12-30T07:24:49+08:00",
+            "snippet": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water."
+          }
+        ],
+        "key": "e6",
+        "summary": "半岛电视台报道，泽连斯基警告俄罗斯正计划在新年夜发动大规模导弹袭击。乌克兰方面称，莫斯科在新年停火前已备好约70枚导弹，基辅呼吁居民储备用水。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "半岛电视台"
+        ],
+        "latest_time": "12-30 07:24"
+      },
+      {
+        "title_zh": "特朗普称俄乌将交换1400名战俘并新年停火",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "特朗普称俄乌将交换1400名战俘 于31日开始新年停火",
+            "url": "https://news.cctv.com/2026/12/30/ARTIIabWKxi7nbM5CFwIqO8J261229.shtml",
+            "published_at": "2026-12-30T04:21:53+08:00",
+            "snippet": "当地时间12月29日，美国总统特朗普表示，根据在阿布扎比会谈上达成的俄乌双方协议，协议涵盖的最后一批1400名战俘将于12月30日和31日在白俄罗斯获释并完成交换，俄乌双方各700人。"
+          }
+        ],
+        "key": "e7",
+        "summary": "当地时间12月29日，美国总统特朗普表示，根据阿布扎比会谈达成的俄乌双方协议，协议涵盖的最后一批1400名战俘将于12月30日和31日在白俄罗斯获释并完成交换，俄乌双方各700人；特朗普还称俄乌将于31日开始新年停火。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "央视网"
+        ],
+        "latest_time": "12-30 04:21"
+      },
+      {
+        "title_zh": "胡塞武装称袭击沙特境内能源设施",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+            "published_at": "2026-12-30T07:40:15+08:00",
+            "snippet": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia &nbsp;&nbsp; Reuters"
+          }
+        ],
+        "key": "e9",
+        "summary": "路透社报道，也门胡塞武装表示其袭击了沙特阿拉伯境内的能源设施。报道未提供袭击的具体地点、时间、目标或损失情况等细节。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "路透社"
+        ],
+        "latest_time": "12-30 07:40"
+      }
+    ],
+    "business": [
+      {
+        "title_zh": "2027年“两新”政策继续实施 支持品类优化调整",
+        "category": "business",
+        "importance": 3,
+        "items": [
+          {
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "2027年“两新”政策继续实施 支持品类优化调整",
+            "url": "https://news.cctv.com/2026/12/30/ARTI5uCH0UPzCxUSzY3cUmmk261229.shtml",
+            "published_at": "2026-12-30T05:31:21+08:00",
+            "snippet": "12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。"
+          }
+        ],
+        "key": "e58",
+        "summary": "央视网报道，12月29日国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，2027年“两新”政策继续实施，支持品类优化调整。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "央视网"
+        ],
+        "latest_time": "12-30 05:31"
+      },
+      {
+        "title_zh": "解读2027年关税调整方案",
+        "category": "business",
+        "importance": 3,
+        "items": [
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
+            "published_at": "2026-12-30T00:35:55+08:00",
+            "snippet": "新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案"
+          }
+        ],
+        "key": "e59",
+        "summary": "中国新闻网刊发新华社稿件，以“促发展、惠民生”为题解读2027年关税调整方案。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "latest_time": "12-30 00:35"
+      },
+      {
+        "title_zh": "美企CEO称希望美国尽快解除对古巴矿山制裁",
+        "category": "business",
+        "importance": 2,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+            "published_at": "2026-12-30T07:30:25+08:00",
+            "snippet": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar &nbsp;&nbsp; Reuters"
+          }
+        ],
+        "key": "e5",
+        "summary": "路透社报道，Sherritt公司负责人希望美国尽快解除对古巴矿山的制裁，该公司股价大幅上涨。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "路透社"
+        ],
+        "latest_time": "12-30 07:30"
+      }
+    ],
+    "technology": [
+      {
+        "title_zh": "宇航员完成第三次太空行走修复空间站冷却系统",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Astronauts complete spacewalk to repair ISS cooling system",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+            "published_at": "2026-12-30T07:58:34+08:00",
+            "snippet": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+            "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+            "published_at": "2026-12-30T05:03:34+08:00",
+            "snippet": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the spac"
+          }
+        ],
+        "key": "e31",
+        "summary": "美国宇航局与加拿大航天局宇航员阿尼尔·梅农和约书亚·库特里克完成一次太空行走，修复国际空间站故障冷却泵，恢复冷却功能。半岛电视台称此次太空行走历时六小时，卫报称历时六个半小时，并称这是第三次太空行走。",
+        "angle": "半岛电视台侧重六小时太空行走与故障冷却泵；卫报侧重第三次太空行走及恢复空间站冷却功能。",
+        "n_sources": 2,
+        "sources": [
+          "半岛电视台",
+          "卫报"
+        ],
+        "latest_time": "12-30 07:58"
+      },
+      {
+        "title_zh": "马斯克、奥尔特曼等AI高管将出席美国国会听证",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+            "published_at": "2026-12-30T06:50:13+08:00",
+            "snippet": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation &nbsp;&nbsp; Reuters"
+          }
+        ],
+        "key": "e32",
+        "summary": "路透社报道，马斯克、奥尔特曼等人工智能企业负责人将出席美国国会听证，民主党人寻求推动监管。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "路透社"
+        ],
+        "latest_time": "12-30 06:50"
+      },
+      {
+        "title_zh": "Anthropic关闭网络安全测试 被指扫描用户桌面",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+            "published_at": "2026-12-30T05:57:03+08:00",
+            "snippet": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch,"
+          }
+        ],
+        "key": "e34",
+        "summary": "卫报报道，Anthropic关闭了一项网络安全测试。独立研究人员发现，名为Umber Finch的工具在部分Claude账户中悄悄收集信息。该工具被描述为一项防欺诈相关功能。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-30 05:57"
+      }
+    ],
+    "health": [
+      {
+        "title_zh": "新AI工具可提前数年发现心脏炎症",
+        "category": "health",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+            "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+            "published_at": "2026-12-30T01:00:03+08:00",
+            "snippet": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by des"
+          }
+        ],
+        "key": "e37",
+        "summary": "卫报报道，科学家开发出一种新AI工具，可在心脏炎症引发心脏病发作前数年发现该问题。该技术利用低辐射CT心脏扫描测量钙化积分，报道称其可能成为“改变游戏规则”的技术。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-30 01:00"
+      },
+      {
+        "title_zh": "无国界医生因员工遇袭暂停南苏丹诊所",
+        "category": "health",
+        "importance": 2,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "MSF suspends South Sudan clinics after staff attacks",
+            "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+            "published_at": "2026-12-30T04:01:23+08:00",
+            "snippet": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment."
+          }
+        ],
+        "key": "e16",
+        "summary": "半岛电视台报道，无国界医生在员工遭遇武装威胁和骚扰后，暂停了南苏丹两家诊所的运作。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "半岛电视台"
+        ],
+        "latest_time": "12-30 04:01"
+      }
+    ],
+    "earth": [
+      {
+        "title_zh": "美国东海岸东北风暴致3死 西海岸强风暴来袭",
+        "category": "earth",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+            "published_at": "2026-12-30T07:41:23+08:00",
+            "snippet": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On Mond"
+          },
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+            "published_at": "2026-12-30T07:35:00+08:00",
+            "snippet": "Monster storms take aim at California with huge amounts of rain and snow possible &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Flooding and power outages as storms hit US coasts",
+            "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T02:15:14+08:00",
+            "snippet": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
+          }
+        ],
+        "key": "e18",
+        "summary": "美国东海岸遭遇东北风暴，弗吉尼亚州和纽约州有树木倒伏致3人死亡；与此同时，强风暴逼近西海岸，加州面临大量降雨和降雪及严重洪水风险。风暴还造成树木和电线杆倒伏、暴雨、停电和交通中断。",
+        "angle": "卫报侧重东海岸3人死亡及加州洪水预警；美联社侧重加州强降雨降雪；BBC侧重洪水、停电与交通中断。",
+        "n_sources": 3,
+        "sources": [
+          "卫报",
+          "美联社",
+          "BBC"
+        ],
+        "latest_time": "12-30 07:41"
+      },
+      {
+        "title_zh": "夏威夷基拉韦厄火山第59次喷发创纪录",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+            "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T01:48:33+08:00",
+            "snippet": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours."
+          }
+        ],
+        "key": "e39",
+        "summary": "BBC报道，夏威夷大岛的基拉韦厄火山于12月28日喷发，这是自2024年以来的第59次喷发，创下纪录。熔岩喷泉持续了约两小时。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-30 01:48"
+      }
+    ],
+    "society": [
+      {
+        "title_zh": "今年逾5700人赴西班牙途中死亡",
+        "category": "society",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+            "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+            "published_at": "2026-12-30T05:06:31+08:00",
+            "snippet": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors."
+          }
+        ],
+        "key": "e17",
+        "summary": "一家援助组织称，今年有超过5700人在试图抵达西班牙途中死亡。半岛电视台报道指出，横渡大西洋长期以来一直是全球最致命的移民路线之一。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "半岛电视台"
+        ],
+        "latest_time": "12-30 05:06"
+      },
+      {
+        "title_zh": "加州锡克教寺庙枪击致1死5伤",
+        "category": "society",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "One dead and five injured after California Sikh temple shooting",
+            "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-29T22:27:41+08:00",
+            "snippet": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
+          }
+        ],
+        "key": "e24",
+        "summary": "BBC报道，加州一座锡克教寺庙发生枪击事件，造成1人死亡、5人受伤。警方称周日的事件似乎是孤立事件，目前没有迹象表明锡克教社区被有意针对。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-29 22:27"
+      }
+    ],
+    "sports": [
+      {
+        "title_zh": "曼城客场战平埃弗顿 争冠受挫",
+        "category": "sports",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Manchester City draw at Everton to stumble in Premier League title race",
+            "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+            "published_at": "2026-12-30T07:52:07+08:00",
+            "snippet": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-30T04:00:14+08:00",
+            "snippet": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton."
+          }
+        ],
+        "key": "e83",
+        "summary": "曼城客场战平埃弗顿，英超争冠受挫。半岛电视台称，多纳鲁马被放在替补席，但曼城未能攻破状态低迷的埃弗顿，阿森纳有机会将领先优势扩大到六分。BBC称，鲁利以零封证明主帅弃用多纳鲁马的决定合理，但曼城未能给阿森纳施压。",
+        "angle": "半岛电视台侧重争冠形势与阿森纳机会；BBC侧重门将轮换决定及曼城未施压阿森纳。",
+        "n_sources": 2,
+        "sources": [
+          "半岛电视台",
+          "BBC"
+        ],
+        "latest_time": "12-30 07:52"
+      }
+    ],
+    "culture": []
+  },
+  "category_order": [
+    "news",
+    "business",
+    "technology",
+    "health",
+    "earth",
+    "society",
+    "sports",
+    "culture"
+  ],
+  "category_labels": {
+    "news": "时政国际",
+    "business": "财经",
+    "technology": "科技",
+    "health": "健康",
+    "earth": "环境与地球",
+    "society": "社会",
+    "sports": "体育",
+    "culture": "文化"
+  },
+  "keyword_hits": [
+    {
+      "key": "e32",
+      "title_zh": "马斯克、奥尔特曼等AI高管将出席美国国会听证",
+      "sources": [
+        "路透社"
+      ]
+    },
+    {
+      "key": "e59",
+      "title_zh": "解读2027年关税调整方案",
+      "sources": [
+        "中国新闻网"
+      ]
+    }
+  ],
+  "keywords": [
+    "人工智能",
+    "芯片",
+    "关税",
+    "金融",
+    "健康",
+    "地球"
+  ],
+  "weekly": [],
+  "errors": []
+}
