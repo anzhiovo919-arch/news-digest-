@@ -2,32 +2,32 @@
   "date": "2027-01-01",
   "title": "每日简报 · 1月1日",
   "weekend": false,
-  "generated_at": "2027-01-01T12:01+08:00",
+  "generated_at": "2027-01-01T18:54+08:00",
   "window_start": "12-31 08:00",
   "window_end": "01-01 08:00",
-  "raw_count": 733,
+  "raw_count": 738,
   "total_events": 18,
-  "source_count": 10,
+  "source_count": 8,
   "top": [
     {
       "key": "e1",
       "title_zh": "习近平发表二〇二七年新年贺词"
     },
     {
-      "key": "e19",
-      "title_zh": "特朗普将加拿大汽车及零部件关税提至35%"
+      "key": "e22",
+      "title_zh": "伊朗警告已做好战争准备，美或大规模打击"
     },
     {
-      "key": "e16",
-      "title_zh": "全球多地举行2027年新年庆祝活动"
+      "key": "e13",
+      "title_zh": "特朗普签署法案禁止中国汽车在美销售"
     },
     {
-      "key": "e21",
-      "title_zh": "特朗普任命泽尔丁为美国常驻联合国代理大使"
+      "key": "e34",
+      "title_zh": "克什米尔村庄遭雪崩掩埋至少31人死亡"
     },
     {
-      "key": "e49",
-      "title_zh": "克什米尔雪崩掩埋村庄至少31人死亡"
+      "key": "e2",
+      "title_zh": "中俄两国元首互致新年贺电"
     }
   ],
   "categories": {
@@ -46,22 +46,6 @@
             "snippet": ""
           },
           {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "新征程上的每一步，都凝结着大家辛勤的付出",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201513.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
-          },
-          {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "带着热爱和期许，一起奔赴二〇二七",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201519.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
-          },
-          {
             "source": "chinanews",
             "source_label": "中国新闻网",
             "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
@@ -72,82 +56,64 @@
           {
             "source": "chinanews",
             "source_label": "中国新闻网",
-            "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-            "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
-            "published_at": "2027-01-01T00:01:33+08:00",
-            "snippet": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”"
+            "title": "毛宁发布多条帖文，转发国家主席习近平二〇二七年新年贺词",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758245.shtml",
+            "published_at": "2026-12-31T21:42:43+08:00",
+            "snippet": "中新网12月31日电 新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。外交部发言人毛宁31日在社交媒体上发布多条帖文，转发习近平主席二〇二七年新年贺词相关内容。"
           },
           {
             "source": "chinanews",
             "source_label": "中国新闻网",
-            "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
-            "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
-            "published_at": "2026-12-31T22:31:14+08:00",
-            "snippet": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。他指出——"
-          },
-          {
-            "source": "xinhua",
-            "source_label": "新华社",
-            "title": "学而时习之丨我们都是追梦人",
-            "url": "https://www.news.cn/video/20261231/fffd2a19ff884a4bb089186e21860483/c.html",
-            "published_at": "2026-12-31T17:19:31+08:00",
-            "snippet": "学而时习之丨我们都是追梦人-习近平主席在新年贺词中多次提及 “我们”。"
+            "title": "捐赠侵华日军罪行相册的美国小伙埃文·凯尔：感谢习近平主席的新年祝福",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758224.shtml",
+            "published_at": "2026-12-31T21:19:03+08:00",
+            "snippet": "中新网12月31日电 新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。"
           }
         ],
         "key": "e1",
-        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。相关报道还提及贺词中的中国科技创新“长跑”，以及“带着热爱和期许，一起奔赴2027”等表述。",
-        "angle": "人民日报侧重贺词原文与“新征程”表述；中新网侧重国际媒体反响与科技创新；新华社侧重贺词中“我们”的多次提及。",
-        "n_sources": 3,
+        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。外交部发言人毛宁在社交媒体发布多条帖文转发相关内容；捐赠侵华日军罪行相册的美国小伙埃文·凯尔表示，感谢习近平主席的新年祝福。",
+        "angle": "人民日报侧重发布贺词本身；中国新闻网侧重国际媒体反响、外交部发言人转发及埃文·凯尔的回应。",
+        "n_sources": 2,
         "sources": [
           "人民日报",
-          "中国新闻网",
-          "新华社"
+          "中国新闻网"
         ],
         "latest_time": "01-01 05:00"
       },
       {
-        "title_zh": "特朗普任命泽尔丁为美国常驻联合国代理大使",
+        "title_zh": "伊朗警告已做好战争准备，美或大规模打击",
         "category": "news",
-        "importance": 4,
+        "importance": 5,
         "items": [
           {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-            "published_at": "2027-01-01T07:29:14+08:00",
-            "snippet": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN &nbsp;&nbsp; Reuters"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T20:33:17+08:00",
+            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
           },
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-            "published_at": "2027-01-01T06:48:10+08:00",
-            "snippet": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes "
-          },
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-            "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-            "published_at": "2027-01-01T06:27:48+08:00",
-            "snippet": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House."
+            "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+            "published_at": "2026-12-31T19:43:09+08:00",
+            "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce"
           }
         ],
-        "key": "e21",
-        "summary": "特朗普任命美国环保署署长李·泽尔丁为美国常驻联合国代理大使。路透社称联合国处于危机之中；卫报和半岛电视台提到，迈克·沃尔兹将离开联合国职务，转任白宫新闻秘书。",
-        "angle": "路透社侧重联合国处于危机；卫报侧重泽尔丁接替沃尔兹；半岛电视台侧重沃尔兹转任白宫新职。",
-        "n_sources": 3,
+        "key": "e22",
+        "summary": "伊朗警告称已“锁定并装填”，处于战争准备状态。此前有报道称特朗普正考虑对伊朗发动大规模打击。伊朗外长表示，伊朗军队自冲突开始以来比任何时候都更做好战争准备。",
+        "angle": "BBC侧重油价因美方可能恢复大规模军事行动的报道而上涨；卫报侧重伊朗外长关于军队战备程度的表态。",
+        "n_sources": 2,
         "sources": [
-          "路透社",
-          "卫报",
-          "半岛电视台"
+          "BBC",
+          "卫报"
         ],
-        "latest_time": "01-01 07:29"
+        "latest_time": "12-31 20:33"
       },
       {
-        "title_zh": "克什米尔雪崩掩埋村庄至少31人死亡",
+        "title_zh": "克什米尔村庄遭雪崩掩埋至少31人死亡",
         "category": "news",
         "importance": 4,
         "items": [
@@ -166,162 +132,95 @@
             "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
             "published_at": "2026-12-31T22:46:28+08:00",
             "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a cen"
-          },
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "Gurez avalanche in Kashmir region reported days after it struck",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-            "published_at": "2027-01-01T04:28:53+08:00",
-            "snippet": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27."
           }
         ],
-        "key": "e49",
-        "summary": "克什米尔一处偏远村庄遭大规模雪崩掩埋，搜救仍在进行。BBC称至少31人死亡、数十人失踪；卫报称救援人员已找到28具遗体，恐有至少65人遇难，并提到当地遭遇数十年来最严重冬季风暴；半岛电视台称雪崩据报于12月27日袭击古雷兹谷地。",
-        "angle": "BBC侧重死亡与失踪人数；卫报侧重遗体回收与风暴背景；半岛电视台侧重袭击时间与地点。",
-        "n_sources": 3,
-        "sources": [
-          "BBC",
-          "卫报",
-          "半岛电视台"
-        ],
-        "latest_time": "01-01 04:28"
-      },
-      {
-        "title_zh": "美国称正协助滞留古巴的美国人撤离",
-        "category": "news",
-        "importance": 4,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Trump says US working to get stranded Americans out of Cuba",
-            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T05:46:27+08:00",
-            "snippet": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Trump says US working to get stranded Americans out of Cuba",
-            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-            "published_at": "2027-01-01T04:27:00+08:00",
-            "snippet": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US stri"
-          }
-        ],
-        "key": "e25",
-        "summary": "美国总统特朗普表示，美方正协助滞留古巴的美国人撤离。报道称，美国袭击后商业航班受到干扰，美国国务院称美国人的安全是“最高优先事项”。特朗普还称已听取有关以色列情报的简报，该情报称古巴可能针对其佛罗里达州住所，但以色列前总理对此提出质疑。",
-        "angle": "BBC 侧重特朗普称已听取以色列情报简报及以方前总理的质疑；卫报侧重商业航班受扰与国务院表态。",
+        "key": "e34",
+        "summary": "克什米尔一处偏远村庄遭大规模雪崩掩埋，搜救仍在进行。BBC称至少31人死亡、数十人失踪；卫报称救援人员已找到28具遗体，并援引消息称恐有至少65人遇难，当地正经历数十年来最严重冬季风暴。",
+        "angle": "BBC侧重死亡与失踪人数及搜救进展；卫报侧重遇难人数恐进一步上升及当地冬季风暴背景。",
         "n_sources": 2,
         "sources": [
           "BBC",
           "卫报"
         ],
-        "latest_time": "01-01 05:46"
+        "latest_time": "01-01 01:53"
       },
       {
-        "title_zh": "苏丹酒店遭无人机袭击致半岛记者死亡",
+        "title_zh": "中俄两国元首互致新年贺电",
         "category": "news",
         "importance": 4,
         "items": [
           {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-            "published_at": "2027-01-01T05:17:56+08:00",
-            "snippet": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T18:52:37+08:00",
-            "snippet": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "中俄两国元首互致新年贺电",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html",
+            "published_at": "2027-01-01T05:00:00+08:00",
+            "snippet": ""
           }
         ],
-        "key": "e53",
-        "summary": "苏丹一家酒店遭无人机袭击，半岛电视台摄像记者死亡。半岛电视台称联合国发言人杜加里克谴责此次袭击；BBC称遇难者为哈桑，并提到格达雷夫市多地传出爆炸。",
-        "angle": "半岛电视台侧重联合国谴责；BBC侧重记者身份与当地爆炸情况。",
-        "n_sources": 2,
+        "key": "e2",
+        "summary": "据人民日报报道，中俄两国元首互致新年贺电。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "半岛电视台",
-          "BBC"
+          "人民日报"
         ],
-        "latest_time": "01-01 05:17"
+        "latest_time": "01-01 05:00"
+      },
+      {
+        "title_zh": "全国政协举行新年茶话会",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "全国政协举行新年茶话会",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html",
+            "published_at": "2027-01-01T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "在全国政协新年茶话会上的讲话",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html",
+            "published_at": "2027-01-01T05:00:00+08:00",
+            "snippet": ""
+          },
+          {
+            "source": "people",
+            "source_label": "人民日报",
+            "title": "在全国政协新年茶话会上的致辞",
+            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html",
+            "published_at": "2027-01-01T05:00:00+08:00",
+            "snippet": ""
+          }
+        ],
+        "key": "e3",
+        "summary": "据人民日报报道，全国政协举行新年茶话会，并刊发在全国政协新年茶话会上的讲话与致辞。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "latest_time": "01-01 05:00"
       }
     ],
     "business": [
       {
-        "title_zh": "特朗普将加拿大汽车及零部件关税提至35%",
-        "category": "business",
-        "importance": 5,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T07:49:15+08:00",
-            "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-            "published_at": "2027-01-01T07:20:27+08:00",
-            "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , bu"
-          }
-        ],
-        "key": "e19",
-        "summary": "特朗普将加拿大汽车及零部件关税提高至35%，重新点燃贸易战。BBC称专家认为该关税可能扰乱北美汽车产业；卫报指出白宫未达到特朗普此前威胁的将加拿大汽车进口关税翻倍的程度。",
-        "angle": "BBC侧重专家对北美汽车产业受扰动的判断；卫报侧重白宫未兑现此前翻倍关税威胁。",
-        "n_sources": 2,
-        "sources": [
-          "BBC",
-          "卫报"
-        ],
-        "latest_time": "01-01 07:49"
-      },
-      {
-        "title_zh": "油价因美国或再袭伊朗报道跳涨",
+        "title_zh": "特朗普签署法案禁止中国汽车在美销售",
         "category": "business",
         "importance": 4,
         "items": [
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-            "published_at": "2027-01-01T01:05:15+08:00",
-            "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of"
+            "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+            "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+            "published_at": "2026-12-31T18:27:05+08:00",
+            "snippet": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conc"
           },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T20:33:17+08:00",
-            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-          }
-        ],
-        "key": "e32",
-        "summary": "有报道称美国总统特朗普正权衡对伊朗发动新的重大打击，油价随之跳涨。卫报称布伦特原油有望以较2026年初高45%的水平收官；BBC称油价涨幅超过6%，伊朗警告称已“锁定目标、准备就绪”。",
-        "angle": "卫报侧重布伦特原油全年涨幅与特朗普会见国安助手的报道；BBC侧重油价涨幅及伊朗的警告表态。",
-        "n_sources": 2,
-        "sources": [
-          "卫报",
-          "BBC"
-        ],
-        "latest_time": "01-01 01:05"
-      },
-      {
-        "title_zh": "特朗普签署法案禁止中国汽车进入美国市场",
-        "category": "business",
-        "importance": 4,
-        "items": [
           {
             "source": "bbc",
             "source_label": "BBC",
@@ -339,19 +238,66 @@
             "snippet": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
           }
         ],
-        "key": "e20",
-        "summary": "BBC报道，特朗普签署立法禁止中国汽车进入美国市场。该措施是华盛顿数十年来在汽车行业采取的最大行动之一，背景涉及国家安全和就业方面的关切。BBC另文探讨美国为何禁止中国汽车。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e13",
+        "summary": "卫报和BBC报道，特朗普签署法案，禁止中国汽车在美国销售直至至少2042年。报道称，立法者和汽车企业此前就国家安全和就业问题发出警告，该措施是华盛顿数十年来在汽车行业采取的最大行动之一。",
+        "angle": "卫报侧重法案期限与贸易影响；BBC侧重国家安全与就业担忧，并解释禁令原因。",
+        "n_sources": 2,
         "sources": [
+          "卫报",
           "BBC"
         ],
         "latest_time": "12-31 23:16"
+      },
+      {
+        "title_zh": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+            "published_at": "2027-01-01T07:20:27+08:00",
+            "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , bu"
+          }
+        ],
+        "key": "e12",
+        "summary": "卫报报道，特朗普将加拿大汽车及汽车零部件关税提高至35%，重新点燃贸易战；白宫未达到总统此前威胁的将加拿大汽车进口关税翻倍的程度。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "01-01 07:20"
+      },
+      {
+        "title_zh": "油价因美或再打击伊朗而跳涨",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+            "published_at": "2027-01-01T01:05:15+08:00",
+            "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of"
+          }
+        ],
+        "key": "e23",
+        "summary": "有报道称特朗普正权衡对伊朗发动新的打击后，油价跳涨。布伦特原油有望以比2026年初高45%的水平结束这一年。报道称特朗普会见了国家安全助手。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "01-01 01:05"
       }
     ],
     "technology": [
       {
-        "title_zh": "中国2026年航天发射99次创新高",
+        "title_zh": "中国2026年航天发射达99次创新高",
         "category": "technology",
         "importance": 4,
         "items": [
@@ -362,76 +308,67 @@
             "url": "https://news.cctv.com/2026/12/31/ARTII0fiNIrzRXuuY1VBNjLl261231.shtml",
             "published_at": "2026-12-31T22:38:48+08:00",
             "snippet": "“十五五”开局之年，近百次点火起飞，托举的不只是卫星和飞船，也见证着中国航天统筹高质量发展和高水平安全，奋力迈向航天强国的双重跃升。"
-          },
-          {
-            "source": "xinhua",
-            "source_label": "新华社",
-            "title": "科学与健康丨99次 从2026年发射新纪录看航天强国新征程",
-            "url": "https://www.news.cn/tech/20261231/bfc5d7cc7ee5423a931b466a6289235c/c.html",
-            "published_at": "2026-12-31T17:43:18+08:00",
-            "snippet": "科学与健康丨99次 从2026年发射新纪录看航天强国新征程-"
           }
         ],
-        "key": "e38",
-        "summary": "中国2026年航天发射达99次，创下新纪录。央视网与新华社均以“从2026年发射新纪录看航天强国新征程”为题报道，称“十五五”开局之年近百次点火起飞，见证中国航天迈向航天强国。",
-        "angle": "央视网侧重统筹高质量发展和高水平安全；新华社侧重科学与健康视角。",
-        "n_sources": 2,
+        "key": "e67",
+        "summary": "央视网报道，2026年中国航天发射达到99次，创下新纪录。报道称，在“十五五”开局之年，近百次点火起飞托举的不只是卫星和飞船，也见证中国航天统筹高质量发展和高水平安全、迈向航天强国的双重跃升。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "央视网",
-          "新华社"
+          "央视网"
         ],
         "latest_time": "12-31 22:38"
       },
       {
-        "title_zh": "英国电信将取消所有电话亭收费",
+        "title_zh": "Woolworths称网络攻击损失6.47亿美元",
         "category": "technology",
-        "importance": 2,
+        "importance": 3,
         "items": [
           {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-            "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-            "published_at": "2027-01-01T02:09:38+08:00",
-            "snippet": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T09:52:39+08:00",
+            "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems."
           }
         ],
-        "key": "e36",
-        "summary": "英国电信（BT）宣布将取消其全部1万个英国电话亭的收费。该电信集团承诺升级并保留剩余电话亭，作为保持社区联系的举措之一。",
+        "key": "e60",
+        "summary": "BBC报道，澳大利亚超市巨头Woolworths表示，网络攻击造成6.47亿美元损失。该零售商本月早些时候在黑客获取其系统访问权限后关闭了网站。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "卫报"
+          "BBC"
         ],
-        "latest_time": "01-01 02:09"
+        "latest_time": "12-31 09:52"
       },
       {
-        "title_zh": "Datadog称合作伙伴网络问题已解决",
+        "title_zh": "纽约因儿童在线安全法被起诉",
         "category": "technology",
-        "importance": 2,
+        "importance": 3,
         "items": [
           {
             "source": "reuters",
             "source_label": "路透社",
-            "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
-            "published_at": "2027-01-01T06:27:29+08:00",
-            "snippet": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials &nbsp;&nbsp; Reuters"
+            "title": "New York sued over children's online safety law",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGgwX3dqTjNYVzFuMnZ2N1ZYUl9GRzlpdUFYZnIyOHByN3RuWFFsRTdhcllDU2ZuWDlsVGdkSEJZaU14OGlEMjFjcXJmakVaN2hmZHhhOHVSTDk0T2E5ZEgyUEF4WWVHajlPa3BVdWhZWVhSU1JjUEZQUFdOdGVXZW1SRWlTMS1KY2ZNWmF1ZXQ0UQ?oc=5",
+            "published_at": "2027-01-01T06:33:43+08:00",
+            "snippet": "New York sued over children's online safety law &nbsp;&nbsp; Reuters"
           }
         ],
-        "key": "e37",
-        "summary": "网络安全公司Datadog表示，在员工凭证泄露后，合作伙伴网络问题已经解决。",
+        "key": "e62",
+        "summary": "路透社报道，纽约因儿童在线安全法被起诉。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "路透社"
         ],
-        "latest_time": "01-01 06:27"
+        "latest_time": "01-01 06:33"
       }
     ],
     "health": [
       {
-        "title_zh": "英国通过法案打造无烟一代",
+        "title_zh": "英国实施无烟一代法案",
         "category": "health",
         "importance": 4,
         "items": [
@@ -444,8 +381,8 @@
             "snippet": "Britain enacts groundbreaking law to create a smoke-free generation &nbsp;&nbsp; AP News"
           }
         ],
-        "key": "e40",
-        "summary": "英国通过一项开创性法律，旨在打造无烟一代。",
+        "key": "e36",
+        "summary": "据美联社报道，英国实施一项旨在打造“无烟一代”的法律。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -454,32 +391,32 @@
         "latest_time": "01-01 07:05"
       },
       {
-        "title_zh": "英国流感病例下降但新年或再激增",
+        "title_zh": "南非报告一例寨卡病毒感染病例",
         "category": "health",
         "importance": 3,
         "items": [
           {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-            "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T18:50:55+08:00",
-            "snippet": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts."
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "南非报告寨卡病毒感染病例 患者曾赴越南旅行",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758182.shtml",
+            "published_at": "2026-12-31T20:33:26+08:00",
+            "snippet": "中新社约翰内斯堡12月31日电 南非广播公司12月31日报道，经实验室检测确诊，南非报告一例寨卡病毒感染病例，患者近期曾前往越南旅行。南非卫生部门提醒国际旅行人员注意防范。"
           }
         ],
-        "key": "e41",
-        "summary": "英国专家表示，尽管上周英格兰因流感住院的人数有所减少，但圣诞聚会后病例可能再次上升，新年期间或出现流感激增。",
+        "key": "e73",
+        "summary": "南非广播公司12月31日报道，经实验室检测确诊，南非报告一例寨卡病毒感染病例，患者近期曾前往越南旅行。南非卫生部门提醒国际旅行人员注意防范。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "BBC"
+          "中国新闻网"
         ],
-        "latest_time": "12-31 18:50"
+        "latest_time": "12-31 20:33"
       }
     ],
     "earth": [
       {
-        "title_zh": "风暴埃里克将给英国带来降雪和大风",
+        "title_zh": "英格兰发布寒冷健康警报，风暴埃里克来袭",
         "category": "earth",
         "importance": 3,
         "items": [
@@ -490,148 +427,95 @@
             "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
             "published_at": "2027-01-01T01:03:58+08:00",
             "snippet": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions acros"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-            "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T20:34:04+08:00",
-            "snippet": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Yellow weather warning for icy surfaces across NI on NYE",
-            "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T19:20:21+08:00",
-            "snippet": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday."
-          }
-        ],
-        "key": "e44",
-        "summary": "风暴埃里克预计在新年期间给英国带来降雪和大风，气象部门对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警；北爱尔兰除夕夜也发布结冰黄色预警。",
-        "angle": "卫报侧重英格兰寒冷健康警报；BBC侧重新年降雪、大风及北爱尔兰结冰预警。",
-        "n_sources": 2,
-        "sources": [
-          "卫报",
-          "BBC"
-        ],
-        "latest_time": "01-01 01:03"
-      },
-      {
-        "title_zh": "西班牙大力推广太阳能以维持低电价",
-        "category": "earth",
-        "importance": 3,
-        "items": [
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-            "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-            "published_at": "2026-12-31T23:38:06+08:00",
-            "snippet": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giv"
           }
         ],
         "key": "e39",
-        "summary": "西班牙大力推广太阳能以维持低电价。政府提供创新税收优惠，家庭安装可再生能源技术快速增长。报道提及乌克兰和伊朗战争仍在持续。",
+        "summary": "据卫报报道，英格兰发布寒冷健康警报，风暴埃里克将给英国带来降雪和大风。气象部门对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警，预计将出现降雪及超过80英里每小时的阵风。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "卫报"
         ],
-        "latest_time": "12-31 23:38"
+        "latest_time": "01-01 01:03"
+      },
+      {
+        "title_zh": "热浪导致鱼类大量死亡",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "How heatwaves are causing mass fish deaths",
+            "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T14:10:39+08:00",
+            "snippet": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?"
+          }
+        ],
+        "key": "e42",
+        "summary": "BBC报道指出，超过一半的鱼类死亡事件发生在夏季，并探讨更多热浪可能对鱼类造成的影响。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-31 14:10"
       }
     ],
     "society": [
       {
         "title_zh": "全球多地举行2027年新年庆祝活动",
         "category": "society",
-        "importance": 4,
+        "importance": 3,
         "items": [
-          {
-            "source": "ap",
-            "source_label": "美联社",
-            "title": "Fireworks light up Sydney and Auckland as the world welcomes 2027 with heightened security",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5",
-            "published_at": "2027-01-01T07:58:00+08:00",
-            "snippet": "Fireworks light up Sydney and Auckland as the world welcomes 2027 with heightened security &nbsp;&nbsp; AP News"
-          },
           {
             "source": "bbc",
             "source_label": "BBC",
             "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
             "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
             "published_at": "2027-01-01T06:01:34+08:00",
-            "snippet": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
-          },
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "Cities across the world are welcoming 2027",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-            "published_at": "2027-01-01T04:14:31+08:00",
-            "snippet": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-            "published_at": "2027-01-01T03:04:51+08:00",
-            "snippet": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new year"
+            "snippet": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
           }
         ],
-        "key": "e16",
-        "summary": "全球多地举行2027年新年庆祝活动。美联社报道悉尼和奥克兰的烟花在安保加强下点亮夜空；BBC提到烟花、无人机与钟声；半岛电视台列举悉尼港烟花、日本敲钟等；卫报称悉尼民众冒雨庆祝，墨尔本聚集50万人，并有警员被非法烟花击中。",
-        "angle": "美联社侧重安保加强；BBC侧重烟花、无人机与钟声等形式；半岛电视台侧重多地庆祝场景；卫报侧重悉尼天气、人群规模及警员被烟花击中事件。",
-        "n_sources": 4,
+        "key": "e10",
+        "summary": "BBC报道，亚洲、中东、非洲和欧洲的民众以烟花、无人机表演和敲钟等方式迎接2027年新年。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "美联社",
-          "BBC",
-          "半岛电视台",
-          "卫报"
+          "BBC"
         ],
-        "latest_time": "01-01 07:58"
+        "latest_time": "01-01 06:01"
       },
       {
-        "title_zh": "杀害两名男童的玛丽·贝尔去世",
+        "title_zh": "匈牙利警方逮捕杀害罗姆女孩嫌疑人",
         "category": "society",
         "importance": 3,
         "items": [
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-            "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-            "published_at": "2027-01-01T06:14:26+08:00",
-            "snippet": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December 19"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Child killer Mary Bell has died",
-            "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T05:54:34+08:00",
-            "snippet": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
+            "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+            "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+            "published_at": "2026-12-31T21:41:41+08:00",
+            "snippet": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching"
           }
         ],
-        "key": "e73",
-        "summary": "玛丽·贝尔去世。她1968年在纽卡斯尔杀害两名男童，分别为四岁的马丁·布朗和三岁的布莱恩·豪，当时年仅11岁，被判过失杀人罪，后获新身份。",
-        "angle": "卫报侧重其定罪与获新身份；BBC侧重案发时间地点及两名受害者。",
-        "n_sources": 2,
+        "key": "e32",
+        "summary": "卫报报道，匈牙利警方逮捕一名男子，此前一名九岁罗姆女孩遭枪击身亡。报道称，总理彼得·马扎尔在袭击发生后结束休假返回；嫌疑人据信曾发出种族主义威胁。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "卫报",
-          "BBC"
+          "卫报"
         ],
-        "latest_time": "01-01 06:14"
+        "latest_time": "12-31 21:41"
       }
     ],
     "sports": [],
     "culture": [
       {
-        "title_zh": "北京钟鼓齐鸣迎接2027年",
+        "title_zh": "北京大钟寺敲响108声钟声迎新年",
         "category": "culture",
-        "importance": 3,
+        "importance": 2,
         "items": [
           {
             "source": "bjnews",
@@ -650,8 +534,8 @@
             "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
           }
         ],
-        "key": "e17",
-        "summary": "新京报报道，北京以钟鼓齐鸣的方式迎接2027年新年，大钟寺敲响108声钟声。报道以文字、图片和视频等全媒体形式呈现这一迎新活动。",
+        "key": "e9",
+        "summary": "新京报报道，北京大钟寺敲响108声钟声迎接新年，并以文字、图片、视频等全媒体形式呈现“钟鼓齐鸣”的迎新场景。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -683,10 +567,16 @@
   },
   "keyword_hits": [
     {
-      "key": "e19",
-      "title_zh": "特朗普将加拿大汽车及零部件关税提至35%",
+      "key": "e12",
+      "title_zh": "特朗普将加拿大汽车及零部件关税提高至35%",
       "sources": [
-        "BBC",
+        "卫报"
+      ]
+    },
+    {
+      "key": "e39",
+      "title_zh": "英格兰发布寒冷健康警报，风暴埃里克来袭",
+      "sources": [
         "卫报"
       ]
     }
