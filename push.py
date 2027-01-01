@@ -44,7 +44,7 @@ def compose_message(d, url):
 def push_wechat(cfg, content, summary, url):
     token = _val(cfg["push"].get("app_token"), "WXPUSHER_APP_TOKEN")
     uid = _val(cfg["push"].get("uid"), "WXPUSHER_UID")
-      if not token or not uid:
+    if not token or not uid:
         raise RuntimeError("缺少 WXPUSHER_APP_TOKEN / WXPUSHER_UID")
     uids = [u.strip() for u in uid.replace("，", ",").split(",") if u.strip()]
     r = httpx.post("https://wxpusher.zjiecode.com/api/send/message",
