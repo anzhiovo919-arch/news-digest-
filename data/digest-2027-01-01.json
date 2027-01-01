@@ -2,68 +2,36 @@
   "date": "2027-01-01",
   "title": "每日简报 · 1月1日",
   "weekend": false,
-  "generated_at": "2027-01-01T19:53+08:00",
+  "generated_at": "2027-01-01T20:05+08:00",
   "window_start": "12-31 08:00",
   "window_end": "01-01 08:00",
-  "raw_count": 726,
+  "raw_count": 739,
   "total_events": 18,
-  "source_count": 7,
+  "source_count": 8,
   "top": [
     {
-      "key": "e12",
-      "title_zh": "伊朗警告已“子弹上膛” 美或酝酿大规模打击"
-    },
-    {
-      "key": "e25",
+      "key": "e1",
       "title_zh": "习近平发表二〇二七年新年贺词"
     },
     {
-      "key": "e1",
+      "key": "e12",
+      "title_zh": "伊朗警告已“上膛待发” 美或酝酿大规模打击"
+    },
+    {
+      "key": "e5",
       "title_zh": "特朗普将加拿大汽车及零部件关税提至35%"
     },
     {
-      "key": "e2",
+      "key": "e6",
       "title_zh": "特朗普签署法案禁止中国汽车在美销售"
     },
     {
-      "key": "e59",
-      "title_zh": "克什米尔村庄遭雪崩掩埋 至少31人死亡"
+      "key": "e11",
+      "title_zh": "美国空袭古巴后哈瓦那民众呼吁改变"
     }
   ],
   "categories": {
     "news": [
-      {
-        "title_zh": "伊朗警告已“子弹上膛” 美或酝酿大规模打击",
-        "category": "news",
-        "importance": 5,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T20:33:17+08:00",
-            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-            "published_at": "2026-12-31T19:43:09+08:00",
-            "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce"
-          }
-        ],
-        "key": "e12",
-        "summary": "BBC与卫报报道，伊朗警告其已“子弹上膛”。此前有报道称特朗普正权衡对伊朗发动大规模打击，并在一次会议上讨论了恢复大规模作战行动。伊朗外长称，伊朗军队自冲突开始以来战备程度高于以往任何时候。",
-        "angle": "BBC侧重油价因相关报道上涨逾6%；卫报侧重伊朗外长关于战备程度的表态。",
-        "n_sources": 2,
-        "sources": [
-          "BBC",
-          "卫报"
-        ],
-        "latest_time": "12-31 20:33"
-      },
       {
         "title_zh": "习近平发表二〇二七年新年贺词",
         "category": "news",
@@ -102,15 +70,55 @@
             "snippet": "中新网12月31日电 新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。"
           }
         ],
-        "key": "e25",
-        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。外交部发言人毛宁在社交媒体发布多条帖文转发贺词相关内容；捐赠侵华日军罪行相册的美国小伙埃文·凯尔表示感谢习近平主席的新年祝福。",
-        "angle": "人民日报侧重贺词发布本身；中国新闻网侧重国际媒体热议、外交部发言人转发及埃文·凯尔回应。",
+        "key": "e1",
+        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。外交部发言人毛宁在社交媒体发布多条帖文转发贺词相关内容；捐赠侵华日军罪行相册的美国小伙埃文·凯尔对习近平主席的新年祝福表示感谢。",
+        "angle": "人民日报侧重贺词发布本身；中新网侧重国际媒体反响、外交部发言人转发及埃文·凯尔致谢。",
         "n_sources": 2,
         "sources": [
           "人民日报",
           "中国新闻网"
         ],
         "latest_time": "01-01 05:00"
+      },
+      {
+        "title_zh": "伊朗警告已“上膛待发” 美或酝酿大规模打击",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T20:33:17+08:00",
+            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+            "published_at": "2026-12-31T19:43:09+08:00",
+            "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+            "published_at": "2027-01-01T01:05:15+08:00",
+            "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of"
+          }
+        ],
+        "key": "e12",
+        "summary": "伊朗表示已“上膛待发”，此前有报道称特朗普正权衡对伊朗发动大规模打击。伊朗外长称伊朗军队自二月冲突开始以来对战争的准备程度前所未有。相关报道推动油价上涨，布伦特原油有望以较2026年初高45%的水平收官。",
+        "angle": "BBC侧重伊朗警告与油价跳涨逾6%；卫报侧重伊朗外长表态及油价上涨细节。",
+        "n_sources": 2,
+        "sources": [
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "01-01 01:05"
       },
       {
         "title_zh": "美国空袭古巴后哈瓦那民众呼吁改变",
@@ -140,19 +148,44 @@
             "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
             "published_at": "2027-01-01T01:51:20+08:00",
             "snippet": "Cubans in Havana tell the BBC about what change they wish to see in their country."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump says US working to get stranded Americans out of Cuba",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+            "published_at": "2027-01-01T04:27:00+08:00",
+            "snippet": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US stri"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+            "published_at": "2027-01-01T02:24:38+08:00",
+            "snippet": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and "
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+            "published_at": "2026-12-31T19:00:49+08:00",
+            "snippet": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he"
           }
         ],
-        "key": "e8",
-        "summary": "美国对古巴发动空袭后，BBC在哈瓦那采访当地民众。受访者表示希望生活得到改善，但质疑美国空袭是否有帮助，并对未来感到担忧。BBC记者称，空袭后哈瓦那街头紧张气氛仍然很高，民众呼吁改变。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e11",
+        "summary": "美国空袭古巴后，哈瓦那民众向BBC表示希望生活改善，但质疑美方打击是否有帮助，并称这是古巴人最难的一年。卫报报道特朗普称美方正努力撤离滞留古巴的美国人，古巴释放一名异见人士，一名佛罗里达共和党人称特朗普无法在古巴复制委内瑞拉策略。",
+        "angle": "BBC侧重哈瓦那民众对改变与美方打击的看法；卫报侧重美方撤离、古巴释放异见人士及共和党人评论。",
+        "n_sources": 2,
         "sources": [
-          "BBC"
+          "BBC",
+          "卫报"
         ],
         "latest_time": "01-01 05:12"
       },
       {
-        "title_zh": "俄乌交换更多战俘 新年停火大体维持",
+        "title_zh": "俄乌交换战俘 新年停火大体维持",
         "category": "news",
         "importance": 4,
         "items": [
@@ -163,39 +196,57 @@
             "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
             "published_at": "2027-01-01T04:15:31+08:00",
             "snippet": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+            "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+            "published_at": "2027-01-01T06:45:18+08:00",
+            "snippet": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holi"
           }
         ],
-        "key": "e14",
-        "summary": "BBC报道，俄罗斯与乌克兰交换了更多战俘。为期48小时的新年停火尽管双方都提出违反停火的指称，但大体上似乎仍在维持；乌克兰称停火第一天有三人死亡。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e13",
+        "summary": "俄罗斯与乌克兰交换更多战俘，新年48小时停火大体维持，尽管双方都提出违反停火的指称，乌克兰称首日有三人死亡。卫报报道停火结束后乌克兰人将在停电和袭击威胁中进入新年，冲突接近第五年，几乎没有迹象显示结束在望。",
+        "angle": "BBC侧重战俘交换与停火大体维持；卫报侧重停火结束后停电、袭击威胁与冲突前景。",
+        "n_sources": 2,
         "sources": [
-          "BBC"
+          "BBC",
+          "卫报"
         ],
-        "latest_time": "01-01 04:15"
+        "latest_time": "01-01 06:45"
       },
       {
-        "title_zh": "中俄两国元首互致新年贺电",
+        "title_zh": "克什米尔村庄遭雪崩掩埋 至少31人死亡",
         "category": "news",
         "importance": 4,
         "items": [
           {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "中俄两国元首互致新年贺电",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T01:53:40+08:00",
+            "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+            "published_at": "2026-12-31T22:46:28+08:00",
+            "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a cen"
           }
         ],
-        "key": "e26",
-        "summary": "据人民日报报道，中俄两国元首互致新年贺电。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e44",
+        "summary": "BBC报道，克什米尔一处偏远山谷发生大规模雪崩掩埋村庄，至少31人死亡、数十人失踪，搜救仍在继续。卫报报道，印控克什米尔救援队已找到28具遗体，并称至少65人恐已遇难，当地正经历数十年来最严重冬季风暴。",
+        "angle": "BBC侧重死亡人数与搜救进展；卫报侧重遗体回收数量、失踪人数估计及冬季风暴背景。",
+        "n_sources": 2,
         "sources": [
-          "人民日报"
+          "BBC",
+          "卫报"
         ],
-        "latest_time": "01-01 05:00"
+        "latest_time": "01-01 01:53"
       }
     ],
     "business": [
@@ -221,9 +272,9 @@
             "snippet": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move &nbsp;&nbsp; AP News"
           }
         ],
-        "key": "e1",
-        "summary": "特朗普将加拿大汽车及零部件关税从25%提高至35%，被视为重启贸易战的最新保护主义举措。卫报指出，白宫并未兑现总统此前将加拿大汽车进口关税翻倍的威胁。美联社报道称，此次上调关税是特朗普政府最新的保护主义行动。",
-        "angle": "卫报侧重白宫未兑现此前翻倍关税威胁；美联社侧重关税由25%升至35%的具体调整。",
+        "key": "e5",
+        "summary": "特朗普将加拿大汽车及零部件关税从25%提高至35%，重新点燃贸易战。卫报指出，白宫未达到总统此前威胁的将加拿大汽车进口关税翻倍的程度；美联社称此举是最新的保护主义举措。",
+        "angle": "卫报侧重白宫未兑现此前翻倍威胁；美联社侧重关税由25%升至35%的保护主义举措。",
         "n_sources": 2,
         "sources": [
           "卫报",
@@ -261,9 +312,9 @@
             "snippet": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
           }
         ],
-        "key": "e2",
-        "summary": "特朗普签署法案，禁止中国汽车在美国销售，至少持续至2042年。报道称，该措施是华盛顿数十年来在汽车行业采取的最大行动之一，背景是议员和汽车企业就国家安全与就业问题发出警告。BBC还就美国为何禁止中国汽车展开分析。",
-        "angle": "卫报侧重禁令持续至2042年及议员、车企的担忧；BBC侧重该措施为数十年来最大汽车行业行动，并追问禁令原因。",
+        "key": "e6",
+        "summary": "特朗普签署法案，禁止中国汽车在美国销售，至少持续至2042年。卫报称立法者和汽车企业曾就国家安全与就业问题发出警告；BBC称该措施是华盛顿数十年来在汽车行业采取的最大行动之一，并追问美国为何禁止中国汽车。",
+        "angle": "卫报侧重立法者与车企对国家安全和就业的担忧；BBC侧重措施规模并追问禁令原因。",
         "n_sources": 2,
         "sources": [
           "卫报",
@@ -272,34 +323,43 @@
         "latest_time": "12-31 23:16"
       },
       {
-        "title_zh": "特朗普或考虑再袭伊朗 国际油价大涨",
+        "title_zh": "美股年末下跌 油价飙升 美债收益率走高",
         "category": "business",
         "importance": 4,
         "items": [
           {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-            "published_at": "2027-01-01T01:05:15+08:00",
-            "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of"
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+            "published_at": "2027-01-01T06:44:00+08:00",
+            "snippet": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 &nbsp;&nbsp; AP News"
+          },
+          {
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "S&P 500 advances for 2026 despite losses in final four months",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
+            "published_at": "2027-01-01T07:47:38+08:00",
+            "snippet": "S&amp;P 500 advances for 2026 despite losses in final four months &nbsp;&nbsp; Reuters"
           }
         ],
-        "key": "e13",
-        "summary": "卫报报道，在有关特朗普正权衡对伊朗发动新一轮打击的报道传出后，油价跳涨。报道称，特朗普与国家安全助手会面后引发油价上涨，布伦特原油有望以较2026年初高出45%的水平结束这一年。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e27",
+        "summary": "美股年末下跌，油价飙升，美债收益率走高，为动荡的2026年收尾。标普500指数在最后四个月下跌的情况下，全年仍录得上涨。",
+        "angle": "美联社侧重年末市场下跌、油价与美债收益率走高；路透社侧重标普500指数全年上涨但末四个月下跌。",
+        "n_sources": 2,
         "sources": [
-          "卫报"
+          "美联社",
+          "路透社"
         ],
-        "latest_time": "01-01 01:05"
+        "latest_time": "01-01 07:47"
       }
     ],
     "technology": [
       {
         "title_zh": "中国2026年航天发射达99次创新纪录",
         "category": "technology",
-        "importance": 4,
+        "importance": 3,
         "items": [
           {
             "source": "cctv",
@@ -308,42 +368,28 @@
             "url": "https://news.cctv.com/2026/12/31/ARTII0fiNIrzRXuuY1VBNjLl261231.shtml",
             "published_at": "2026-12-31T22:38:48+08:00",
             "snippet": "“十五五”开局之年，近百次点火起飞，托举的不只是卫星和飞船，也见证着中国航天统筹高质量发展和高水平安全，奋力迈向航天强国的双重跃升。"
+          },
+          {
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "【国际微访谈】齐尚·阿里：中国空间站向世界敞开大门 和平利用太空正当时",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758021.shtml",
+            "published_at": "2026-12-31T17:08:57+08:00",
+            "snippet": "国际在线报道：作为首位进入中国空间站的外籍航天员，巴基斯坦航天员齐尚·阿里(Zeeshan Ali)通过神舟二十四号载人飞行任务，亲身参与了中国空间站的国际合作实践。"
           }
         ],
-        "key": "e73",
-        "summary": "央视网报道，2026年中国航天发射达99次，创下新纪录。报道称，在“十五五”开局之年，近百次点火起飞托举的不只是卫星和飞船，也见证中国航天统筹高质量发展和高水平安全，奋力迈向航天强国的双重跃升。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e41",
+        "summary": "央视网报道，2026年中国航天发射达99次，创下新纪录，并称“十五五”开局之年近百次点火起飞见证中国航天迈向航天强国。中国新闻网刊发国际微访谈，巴基斯坦航天员齐尚·阿里作为首位进入中国空间站的外籍航天员，通过神舟二十四号载人飞行任务参与中国空间站国际合作实践。",
+        "angle": "央视网侧重发射次数新纪录与航天强国建设；中国新闻网侧重外籍航天员参与中国空间站国际合作。",
+        "n_sources": 2,
         "sources": [
-          "央视网"
+          "央视网",
+          "中国新闻网"
         ],
         "latest_time": "12-31 22:38"
       },
       {
-        "title_zh": "纽约儿童在线安全法遭起诉",
-        "category": "technology",
-        "importance": 3,
-        "items": [
-          {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "New York sued over children's online safety law",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGgwX3dqTjNYVzFuMnZ2N1ZYUl9GRzlpdUFYZnIyOHByN3RuWFFsRTdhcllDU2ZuWDlsVGdkSEJZaU14OGlEMjFjcXJmakVaN2hmZHhhOHVSTDk0T2E5ZEgyUEF4WWVHajlPa3BVdWhZWVhSU1JjUEZQUFdOdGVXZW1SRWlTMS1KY2ZNWmF1ZXQ0UQ?oc=5",
-            "published_at": "2027-01-01T06:33:43+08:00",
-            "snippet": "New York sued over children's online safety law &nbsp;&nbsp; Reuters"
-          }
-        ],
-        "key": "e67",
-        "summary": "路透社报道，纽约因儿童在线安全法遭到起诉。报道未提供更多细节。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "路透社"
-        ],
-        "latest_time": "01-01 06:33"
-      },
-      {
-        "title_zh": "澳大利亚Woolworths称网络攻击损失6.47亿澳元",
+        "title_zh": "伍尔沃斯称网络攻击造成6.47亿澳元损失",
         "category": "technology",
         "importance": 3,
         "items": [
@@ -356,21 +402,44 @@
             "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems."
           }
         ],
-        "key": "e69",
-        "summary": "BBC报道，澳大利亚超市巨头Woolworths表示，网络攻击造成6.47亿澳元损失。该零售商本月早些时候在黑客获取其系统访问权限后关闭了网站。",
+        "key": "e36",
+        "summary": "澳大利亚超市巨头伍尔沃斯表示，网络攻击造成6.47亿澳元损失。报道称，黑客进入其系统后，该零售商于本月早些时候关闭了网站。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "BBC"
         ],
         "latest_time": "12-31 09:52"
+      },
+      {
+        "title_zh": "谷歌AI竞赛中轻视用户同意被罚10亿美元",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+            "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+            "published_at": "2026-12-31T20:00:49+08:00",
+            "snippet": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelli"
+          }
+        ],
+        "key": "e38",
+        "summary": "卫报文章称，谷歌在 AI 竞赛中急于提升 Gemini 的竞争地位，将用户同意视为“减速带”，最终付出10亿美元的代价。报道指出，这家科技巨头在推进过程中碾压了用户的同意权。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "12-31 20:00"
       }
     ],
     "health": [
       {
-        "title_zh": "英国通过开创性法律打造无烟一代",
+        "title_zh": "英国实施无烟一代法案",
         "category": "health",
-        "importance": 4,
+        "importance": 3,
         "items": [
           {
             "source": "ap",
@@ -381,8 +450,8 @@
             "snippet": "Britain enacts groundbreaking law to create a smoke-free generation &nbsp;&nbsp; AP News"
           }
         ],
-        "key": "e49",
-        "summary": "美联社报道，英国通过一项开创性法律，旨在打造“无烟一代”。报道未提供法律具体条款、生效时间或适用范围等细节。",
+        "key": "e42",
+        "summary": "美联社报道，英国实施一项旨在创造“无烟一代”的法律，报道称该法具有开创性意义。素材未提供法案具体条款、生效时间及适用范围等细节。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -391,27 +460,27 @@
         "latest_time": "01-01 06:51"
       },
       {
-        "title_zh": "英格兰流感病例下降 新年或再迎高峰",
+        "title_zh": "英国数万需紧急救治的NHS患者乘出租车就医",
         "category": "health",
         "importance": 3,
         "items": [
           {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-            "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T18:50:55+08:00",
-            "snippet": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts."
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
+            "url": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
+            "published_at": "2026-12-31T21:00:51+08:00",
+            "snippet": "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could deteriorate en route Tens of thousands of patients are being taken to hospital by taxi after asking the NHS for urgent or emergency medical care, the Guardian has found. The NHS’s widespread use of taxis "
           }
         ],
-        "key": "e50",
-        "summary": "BBC报道，英格兰上周因流感住院的人数有所减少，但专家表示，圣诞聚会后病例可能再次上升，新年或出现流感高峰。",
+        "key": "e56",
+        "summary": "《卫报》独家报道称，英格兰和苏格兰有数万名需要紧急救治的NHS患者乘出租车前往医院。出租车被广泛使用引发担忧，患者可能在途中病情恶化。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "BBC"
+          "卫报"
         ],
-        "latest_time": "12-31 18:50"
+        "latest_time": "12-31 21:00"
       }
     ],
     "earth": [
@@ -427,122 +496,139 @@
             "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
             "published_at": "2027-01-01T01:03:58+08:00",
             "snippet": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions acros"
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Yellow weather warning for icy surfaces across NI on NYE",
+            "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T19:20:21+08:00",
+            "snippet": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday."
           }
         ],
-        "key": "e52",
-        "summary": "卫报报道，英格兰发布寒冷健康警报，风暴埃里克将给英国带来降雪和大风。英国气象局对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警，预计阵风超过80英里每小时。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e43",
+        "summary": "卫报报道，英格兰发布寒冷健康警报，风暴埃里克将给英国带来降雪和大风，气象部门对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警，预报阵风超过80英里每小时。BBC报道，北爱尔兰除夕夜发布路面结冰黄色天气预警，预警于周四18:00 GMT生效，持续至周五11:00。",
+        "angle": "卫报侧重风暴埃里克带来的降雪、大风及英格兰寒冷健康警报；BBC侧重北爱尔兰除夕夜结冰预警的生效时段。",
+        "n_sources": 2,
         "sources": [
-          "卫报"
+          "卫报",
+          "BBC"
         ],
         "latest_time": "01-01 01:03"
       },
       {
-        "title_zh": "西班牙大力推广太阳能 维持低电价",
+        "title_zh": "印度农民因厄尔尼诺毁坏作物请求自杀许可",
         "category": "earth",
         "importance": 3,
         "items": [
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-            "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-            "published_at": "2026-12-31T23:38:06+08:00",
-            "snippet": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giv"
+            "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+            "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+            "published_at": "2026-12-31T22:49:08+08:00",
+            "snippet": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up caus"
           }
         ],
-        "key": "e57",
-        "summary": "卫报报道，西班牙政府大力推广太阳能，通过创新税收优惠等措施，推动家庭安装可再生能源技术快速增长，同时维持较低电价。报道提及乌克兰和伊朗战事仍在持续的背景。",
+        "key": "e46",
+        "summary": "卫报报道，印度马哈拉施特拉邦50多名农民因厄尔尼诺导致大豆、棉花和黑豆作物歉收，向部长求助并威胁自杀，请求允许其结束生命。素材未提供政府回应及后续处理情况。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "卫报"
         ],
-        "latest_time": "12-31 23:38"
+        "latest_time": "12-31 22:49"
       }
     ],
     "society": [
       {
-        "title_zh": "克什米尔村庄遭雪崩掩埋 至少31人死亡",
+        "title_zh": "英国女子被贩运至爱泼斯坦牧场 新墨西哥调查指称",
         "category": "society",
-        "importance": 4,
+        "importance": 3,
         "items": [
           {
             "source": "bbc",
             "source_label": "BBC",
-            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T01:53:40+08:00",
-            "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-            "published_at": "2026-12-31T22:46:28+08:00",
-            "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a cen"
+            "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+            "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T18:11:44+08:00",
+            "snippet": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
           }
         ],
-        "key": "e59",
-        "summary": "BBC报道，克什米尔一处偏远山谷遭大规模雪崩掩埋村庄，至少31人死亡、数十人失踪，搜救仍在继续。卫报称救援人员已找到28具遗体，恐至少65人遇难，并称这是数十年来最严重的冬季风暴。",
-        "angle": "BBC侧重死亡与失踪人数及搜救进展；卫报侧重已找到遗体数量、恐遇难人数及冬季风暴背景。",
-        "n_sources": 2,
-        "sources": [
-          "BBC",
-          "卫报"
-        ],
-        "latest_time": "01-01 01:53"
-      },
-      {
-        "title_zh": "土耳其旅游大巴坠崖 23死25伤",
-        "category": "society",
-        "importance": 4,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-            "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T19:08:35+08:00",
-            "snippet": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
-          }
-        ],
-        "key": "e60",
-        "summary": "BBC报道，土耳其一辆旅游大巴在前往格鲁吉亚参加新年庆祝活动途中坠下约50米斜坡，造成23人死亡、25人受伤。",
+        "key": "e61",
+        "summary": "BBC报道，新墨西哥州一项调查指称一名英国女子被贩运至爱泼斯坦牧场。该委员会是首个此类州级立法调查，并对执法部门过去与爱泼斯坦相关的失职提出严厉批评。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "BBC"
         ],
-        "latest_time": "12-31 19:08"
+        "latest_time": "12-31 18:11"
+      },
+      {
+        "title_zh": "英国社会照护体系被批“残酷抽签”",
+        "category": "society",
+        "importance": 2,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
+            "published_at": "2027-01-01T01:30:02+08:00",
+            "snippet": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we consider why the cost of looking after people in old age should be shared by us all instead of falling on the unluckiest few For two decades, while other rich countries reformed social care, Westmins"
+          }
+        ],
+        "key": "e60",
+        "summary": "《卫报》社论以“变老的残酷抽签”为题评论英国社会照护体系，并称在假期期间的前瞻专栏中，将讨论照护老年人的成本问题。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "卫报"
+        ],
+        "latest_time": "01-01 01:30"
       }
     ],
     "sports": [],
     "culture": [
       {
-        "title_zh": "演员起诉《侠盗猎车手6》角色与其相似",
+        "title_zh": "全球多地举行烟花无人机与敲钟跨年庆祝",
         "category": "culture",
-        "importance": 2,
+        "importance": 3,
         "items": [
           {
             "source": "bbc",
             "source_label": "BBC",
-            "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-            "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T01:09:13+08:00",
-            "snippet": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+            "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T06:01:34+08:00",
+            "snippet": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
+          },
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "钟鼓齐鸣迎新年，大钟寺敲响108声钟声",
+            "url": "https://www.bjnews.com.cn/detail/1798759653129822.html",
+            "published_at": "2027-01-01T07:33:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+          },
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "视频｜钟鼓齐鸣，北京喜迎2027",
+            "url": "https://www.bjnews.com.cn/detail/1798756605129798.html",
+            "published_at": "2027-01-01T07:13:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
           }
         ],
-        "key": "e72",
-        "summary": "BBC报道，演员George Anthony Richardson起诉《侠盗猎车手6》中的角色Boobie Ike与其相似。他表示该角色的形象与自己的相貌“实质上”相似。",
-        "angle": "",
-        "n_sources": 1,
+        "key": "e24",
+        "summary": "BBC报道，亚洲、中东、非洲和欧洲的民众以烟花、无人机和敲钟等方式迎接2027年。新京报报道，北京大钟寺敲响108声钟声，并以“钟鼓齐鸣”迎接新年。",
+        "angle": "BBC 侧重全球多地跨年庆祝；新京报侧重北京大钟寺敲钟及本地迎新年活动。",
+        "n_sources": 2,
         "sources": [
-          "BBC"
+          "BBC",
+          "新京报"
         ],
-        "latest_time": "01-01 01:09"
+        "latest_time": "01-01 07:33"
       }
     ]
   },
@@ -568,7 +654,7 @@
   },
   "keyword_hits": [
     {
-      "key": "e1",
+      "key": "e5",
       "title_zh": "特朗普将加拿大汽车及零部件关税提至35%",
       "sources": [
         "卫报",
@@ -576,10 +662,11 @@
       ]
     },
     {
-      "key": "e52",
+      "key": "e43",
       "title_zh": "英格兰发布寒冷健康警报 风暴埃里克来袭",
       "sources": [
-        "卫报"
+        "卫报",
+        "BBC"
       ]
     }
   ],
