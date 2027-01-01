@@ -2,36 +2,68 @@
   "date": "2027-01-01",
   "title": "每日简报 · 1月1日",
   "weekend": false,
-  "generated_at": "2027-01-01T18:54+08:00",
+  "generated_at": "2027-01-01T19:53+08:00",
   "window_start": "12-31 08:00",
   "window_end": "01-01 08:00",
-  "raw_count": 738,
+  "raw_count": 726,
   "total_events": 18,
-  "source_count": 8,
+  "source_count": 7,
   "top": [
     {
-      "key": "e1",
+      "key": "e12",
+      "title_zh": "伊朗警告已“子弹上膛” 美或酝酿大规模打击"
+    },
+    {
+      "key": "e25",
       "title_zh": "习近平发表二〇二七年新年贺词"
     },
     {
-      "key": "e22",
-      "title_zh": "伊朗警告已做好战争准备，美或大规模打击"
-    },
-    {
-      "key": "e13",
-      "title_zh": "特朗普签署法案禁止中国汽车在美销售"
-    },
-    {
-      "key": "e34",
-      "title_zh": "克什米尔村庄遭雪崩掩埋至少31人死亡"
+      "key": "e1",
+      "title_zh": "特朗普将加拿大汽车及零部件关税提至35%"
     },
     {
       "key": "e2",
-      "title_zh": "中俄两国元首互致新年贺电"
+      "title_zh": "特朗普签署法案禁止中国汽车在美销售"
+    },
+    {
+      "key": "e59",
+      "title_zh": "克什米尔村庄遭雪崩掩埋 至少31人死亡"
     }
   ],
   "categories": {
     "news": [
+      {
+        "title_zh": "伊朗警告已“子弹上膛” 美或酝酿大规模打击",
+        "category": "news",
+        "importance": 5,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T20:33:17+08:00",
+            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+            "published_at": "2026-12-31T19:43:09+08:00",
+            "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce"
+          }
+        ],
+        "key": "e12",
+        "summary": "BBC与卫报报道，伊朗警告其已“子弹上膛”。此前有报道称特朗普正权衡对伊朗发动大规模打击，并在一次会议上讨论了恢复大规模作战行动。伊朗外长称，伊朗军队自冲突开始以来战备程度高于以往任何时候。",
+        "angle": "BBC侧重油价因相关报道上涨逾6%；卫报侧重伊朗外长关于战备程度的表态。",
+        "n_sources": 2,
+        "sources": [
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "12-31 20:33"
+      },
       {
         "title_zh": "习近平发表二〇二七年新年贺词",
         "category": "news",
@@ -70,9 +102,9 @@
             "snippet": "中新网12月31日电 新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。"
           }
         ],
-        "key": "e1",
-        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。外交部发言人毛宁在社交媒体发布多条帖文转发相关内容；捐赠侵华日军罪行相册的美国小伙埃文·凯尔表示，感谢习近平主席的新年祝福。",
-        "angle": "人民日报侧重发布贺词本身；中国新闻网侧重国际媒体反响、外交部发言人转发及埃文·凯尔的回应。",
+        "key": "e25",
+        "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。外交部发言人毛宁在社交媒体发布多条帖文转发贺词相关内容；捐赠侵华日军罪行相册的美国小伙埃文·凯尔表示感谢习近平主席的新年祝福。",
+        "angle": "人民日报侧重贺词发布本身；中国新闻网侧重国际媒体热议、外交部发言人转发及埃文·凯尔回应。",
         "n_sources": 2,
         "sources": [
           "人民日报",
@@ -81,68 +113,66 @@
         "latest_time": "01-01 05:00"
       },
       {
-        "title_zh": "伊朗警告已做好战争准备，美或大规模打击",
-        "category": "news",
-        "importance": 5,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T20:33:17+08:00",
-            "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-          },
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-            "published_at": "2026-12-31T19:43:09+08:00",
-            "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce"
-          }
-        ],
-        "key": "e22",
-        "summary": "伊朗警告称已“锁定并装填”，处于战争准备状态。此前有报道称特朗普正考虑对伊朗发动大规模打击。伊朗外长表示，伊朗军队自冲突开始以来比任何时候都更做好战争准备。",
-        "angle": "BBC侧重油价因美方可能恢复大规模军事行动的报道而上涨；卫报侧重伊朗外长关于军队战备程度的表态。",
-        "n_sources": 2,
-        "sources": [
-          "BBC",
-          "卫报"
-        ],
-        "latest_time": "12-31 20:33"
-      },
-      {
-        "title_zh": "克什米尔村庄遭雪崩掩埋至少31人死亡",
+        "title_zh": "美国空袭古巴后哈瓦那民众呼吁改变",
         "category": "news",
         "importance": 4,
         "items": [
           {
             "source": "bbc",
             "source_label": "BBC",
-            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T01:53:40+08:00",
-            "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+            "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T05:12:28+08:00",
+            "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
           },
           {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-            "published_at": "2026-12-31T22:46:28+08:00",
-            "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a cen"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "'The toughest year for Cubans'",
+            "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T05:09:02+08:00",
+            "snippet": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "'This is no way to live': Cubans call for change after US strikes",
+            "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T01:51:20+08:00",
+            "snippet": "Cubans in Havana tell the BBC about what change they wish to see in their country."
           }
         ],
-        "key": "e34",
-        "summary": "克什米尔一处偏远村庄遭大规模雪崩掩埋，搜救仍在进行。BBC称至少31人死亡、数十人失踪；卫报称救援人员已找到28具遗体，并援引消息称恐有至少65人遇难，当地正经历数十年来最严重冬季风暴。",
-        "angle": "BBC侧重死亡与失踪人数及搜救进展；卫报侧重遇难人数恐进一步上升及当地冬季风暴背景。",
-        "n_sources": 2,
+        "key": "e8",
+        "summary": "美国对古巴发动空袭后，BBC在哈瓦那采访当地民众。受访者表示希望生活得到改善，但质疑美国空袭是否有帮助，并对未来感到担忧。BBC记者称，空袭后哈瓦那街头紧张气氛仍然很高，民众呼吁改变。",
+        "angle": "",
+        "n_sources": 1,
         "sources": [
-          "BBC",
-          "卫报"
+          "BBC"
         ],
-        "latest_time": "01-01 01:53"
+        "latest_time": "01-01 05:12"
+      },
+      {
+        "title_zh": "俄乌交换更多战俘 新年停火大体维持",
+        "category": "news",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T04:15:31+08:00",
+            "snippet": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+          }
+        ],
+        "key": "e14",
+        "summary": "BBC报道，俄罗斯与乌克兰交换了更多战俘。为期48小时的新年停火尽管双方都提出违反停火的指称，但大体上似乎仍在维持；乌克兰称停火第一天有三人死亡。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "01-01 04:15"
       },
       {
         "title_zh": "中俄两国元首互致新年贺电",
@@ -158,47 +188,8 @@
             "snippet": ""
           }
         ],
-        "key": "e2",
+        "key": "e26",
         "summary": "据人民日报报道，中俄两国元首互致新年贺电。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "人民日报"
-        ],
-        "latest_time": "01-01 05:00"
-      },
-      {
-        "title_zh": "全国政协举行新年茶话会",
-        "category": "news",
-        "importance": 4,
-        "items": [
-          {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "全国政协举行新年茶话会",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
-          },
-          {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "在全国政协新年茶话会上的讲话",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
-          },
-          {
-            "source": "people",
-            "source_label": "人民日报",
-            "title": "在全国政协新年茶话会上的致辞",
-            "url": "http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html",
-            "published_at": "2027-01-01T05:00:00+08:00",
-            "snippet": ""
-          }
-        ],
-        "key": "e3",
-        "summary": "据人民日报报道，全国政协举行新年茶话会，并刊发在全国政协新年茶话会上的讲话与致辞。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -208,6 +199,38 @@
       }
     ],
     "business": [
+      {
+        "title_zh": "特朗普将加拿大汽车及零部件关税提至35%",
+        "category": "business",
+        "importance": 4,
+        "items": [
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+            "published_at": "2027-01-01T07:20:27+08:00",
+            "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , bu"
+          },
+          {
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+            "published_at": "2027-01-01T07:02:55+08:00",
+            "snippet": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move &nbsp;&nbsp; AP News"
+          }
+        ],
+        "key": "e1",
+        "summary": "特朗普将加拿大汽车及零部件关税从25%提高至35%，被视为重启贸易战的最新保护主义举措。卫报指出，白宫并未兑现总统此前将加拿大汽车进口关税翻倍的威胁。美联社报道称，此次上调关税是特朗普政府最新的保护主义行动。",
+        "angle": "卫报侧重白宫未兑现此前翻倍关税威胁；美联社侧重关税由25%升至35%的具体调整。",
+        "n_sources": 2,
+        "sources": [
+          "卫报",
+          "美联社"
+        ],
+        "latest_time": "01-01 07:20"
+      },
       {
         "title_zh": "特朗普签署法案禁止中国汽车在美销售",
         "category": "business",
@@ -238,9 +261,9 @@
             "snippet": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
           }
         ],
-        "key": "e13",
-        "summary": "卫报和BBC报道，特朗普签署法案，禁止中国汽车在美国销售直至至少2042年。报道称，立法者和汽车企业此前就国家安全和就业问题发出警告，该措施是华盛顿数十年来在汽车行业采取的最大行动之一。",
-        "angle": "卫报侧重法案期限与贸易影响；BBC侧重国家安全与就业担忧，并解释禁令原因。",
+        "key": "e2",
+        "summary": "特朗普签署法案，禁止中国汽车在美国销售，至少持续至2042年。报道称，该措施是华盛顿数十年来在汽车行业采取的最大行动之一，背景是议员和汽车企业就国家安全与就业问题发出警告。BBC还就美国为何禁止中国汽车展开分析。",
+        "angle": "卫报侧重禁令持续至2042年及议员、车企的担忧；BBC侧重该措施为数十年来最大汽车行业行动，并追问禁令原因。",
         "n_sources": 2,
         "sources": [
           "卫报",
@@ -249,30 +272,7 @@
         "latest_time": "12-31 23:16"
       },
       {
-        "title_zh": "特朗普将加拿大汽车及零部件关税提高至35%",
-        "category": "business",
-        "importance": 4,
-        "items": [
-          {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-            "published_at": "2027-01-01T07:20:27+08:00",
-            "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , bu"
-          }
-        ],
-        "key": "e12",
-        "summary": "卫报报道，特朗普将加拿大汽车及汽车零部件关税提高至35%，重新点燃贸易战；白宫未达到总统此前威胁的将加拿大汽车进口关税翻倍的程度。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "卫报"
-        ],
-        "latest_time": "01-01 07:20"
-      },
-      {
-        "title_zh": "油价因美或再打击伊朗而跳涨",
+        "title_zh": "特朗普或考虑再袭伊朗 国际油价大涨",
         "category": "business",
         "importance": 4,
         "items": [
@@ -285,8 +285,8 @@
             "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of"
           }
         ],
-        "key": "e23",
-        "summary": "有报道称特朗普正权衡对伊朗发动新的打击后，油价跳涨。布伦特原油有望以比2026年初高45%的水平结束这一年。报道称特朗普会见了国家安全助手。",
+        "key": "e13",
+        "summary": "卫报报道，在有关特朗普正权衡对伊朗发动新一轮打击的报道传出后，油价跳涨。报道称，特朗普与国家安全助手会面后引发油价上涨，布伦特原油有望以较2026年初高出45%的水平结束这一年。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -297,7 +297,7 @@
     ],
     "technology": [
       {
-        "title_zh": "中国2026年航天发射达99次创新高",
+        "title_zh": "中国2026年航天发射达99次创新纪录",
         "category": "technology",
         "importance": 4,
         "items": [
@@ -310,8 +310,8 @@
             "snippet": "“十五五”开局之年，近百次点火起飞，托举的不只是卫星和飞船，也见证着中国航天统筹高质量发展和高水平安全，奋力迈向航天强国的双重跃升。"
           }
         ],
-        "key": "e67",
-        "summary": "央视网报道，2026年中国航天发射达到99次，创下新纪录。报道称，在“十五五”开局之年，近百次点火起飞托举的不只是卫星和飞船，也见证中国航天统筹高质量发展和高水平安全、迈向航天强国的双重跃升。",
+        "key": "e73",
+        "summary": "央视网报道，2026年中国航天发射达99次，创下新纪录。报道称，在“十五五”开局之年，近百次点火起飞托举的不只是卫星和飞船，也见证中国航天统筹高质量发展和高水平安全，奋力迈向航天强国的双重跃升。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -320,30 +320,7 @@
         "latest_time": "12-31 22:38"
       },
       {
-        "title_zh": "Woolworths称网络攻击损失6.47亿美元",
-        "category": "technology",
-        "importance": 3,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T09:52:39+08:00",
-            "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems."
-          }
-        ],
-        "key": "e60",
-        "summary": "BBC报道，澳大利亚超市巨头Woolworths表示，网络攻击造成6.47亿美元损失。该零售商本月早些时候在黑客获取其系统访问权限后关闭了网站。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "BBC"
-        ],
-        "latest_time": "12-31 09:52"
-      },
-      {
-        "title_zh": "纽约因儿童在线安全法被起诉",
+        "title_zh": "纽约儿童在线安全法遭起诉",
         "category": "technology",
         "importance": 3,
         "items": [
@@ -356,19 +333,42 @@
             "snippet": "New York sued over children's online safety law &nbsp;&nbsp; Reuters"
           }
         ],
-        "key": "e62",
-        "summary": "路透社报道，纽约因儿童在线安全法被起诉。",
+        "key": "e67",
+        "summary": "路透社报道，纽约因儿童在线安全法遭到起诉。报道未提供更多细节。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "路透社"
         ],
         "latest_time": "01-01 06:33"
+      },
+      {
+        "title_zh": "澳大利亚Woolworths称网络攻击损失6.47亿澳元",
+        "category": "technology",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T09:52:39+08:00",
+            "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+          }
+        ],
+        "key": "e69",
+        "summary": "BBC报道，澳大利亚超市巨头Woolworths表示，网络攻击造成6.47亿澳元损失。该零售商本月早些时候在黑客获取其系统访问权限后关闭了网站。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-31 09:52"
       }
     ],
     "health": [
       {
-        "title_zh": "英国实施无烟一代法案",
+        "title_zh": "英国通过开创性法律打造无烟一代",
         "category": "health",
         "importance": 4,
         "items": [
@@ -377,46 +377,46 @@
             "source_label": "美联社",
             "title": "Britain enacts groundbreaking law to create a smoke-free generation",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
-            "published_at": "2027-01-01T07:05:15+08:00",
+            "published_at": "2027-01-01T06:51:00+08:00",
             "snippet": "Britain enacts groundbreaking law to create a smoke-free generation &nbsp;&nbsp; AP News"
           }
         ],
-        "key": "e36",
-        "summary": "据美联社报道，英国实施一项旨在打造“无烟一代”的法律。",
+        "key": "e49",
+        "summary": "美联社报道，英国通过一项开创性法律，旨在打造“无烟一代”。报道未提供法律具体条款、生效时间或适用范围等细节。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "美联社"
         ],
-        "latest_time": "01-01 07:05"
+        "latest_time": "01-01 06:51"
       },
       {
-        "title_zh": "南非报告一例寨卡病毒感染病例",
+        "title_zh": "英格兰流感病例下降 新年或再迎高峰",
         "category": "health",
         "importance": 3,
         "items": [
           {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "南非报告寨卡病毒感染病例 患者曾赴越南旅行",
-            "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758182.shtml",
-            "published_at": "2026-12-31T20:33:26+08:00",
-            "snippet": "中新社约翰内斯堡12月31日电 南非广播公司12月31日报道，经实验室检测确诊，南非报告一例寨卡病毒感染病例，患者近期曾前往越南旅行。南非卫生部门提醒国际旅行人员注意防范。"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+            "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T18:50:55+08:00",
+            "snippet": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts."
           }
         ],
-        "key": "e73",
-        "summary": "南非广播公司12月31日报道，经实验室检测确诊，南非报告一例寨卡病毒感染病例，患者近期曾前往越南旅行。南非卫生部门提醒国际旅行人员注意防范。",
+        "key": "e50",
+        "summary": "BBC报道，英格兰上周因流感住院的人数有所减少，但专家表示，圣诞聚会后病例可能再次上升，新年或出现流感高峰。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "中国新闻网"
+          "BBC"
         ],
-        "latest_time": "12-31 20:33"
+        "latest_time": "12-31 18:50"
       }
     ],
     "earth": [
       {
-        "title_zh": "英格兰发布寒冷健康警报，风暴埃里克来袭",
+        "title_zh": "英格兰发布寒冷健康警报 风暴埃里克来袭",
         "category": "earth",
         "importance": 3,
         "items": [
@@ -429,8 +429,8 @@
             "snippet": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions acros"
           }
         ],
-        "key": "e39",
-        "summary": "据卫报报道，英格兰发布寒冷健康警报，风暴埃里克将给英国带来降雪和大风。气象部门对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警，预计将出现降雪及超过80英里每小时的阵风。",
+        "key": "e52",
+        "summary": "卫报报道，英格兰发布寒冷健康警报，风暴埃里克将给英国带来降雪和大风。英国气象局对英格兰和威尔士部分地区发布降雪黄色预警，对苏格兰发布结冰预警，预计阵风超过80英里每小时。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -439,109 +439,110 @@
         "latest_time": "01-01 01:03"
       },
       {
-        "title_zh": "热浪导致鱼类大量死亡",
+        "title_zh": "西班牙大力推广太阳能 维持低电价",
         "category": "earth",
-        "importance": 3,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "How heatwaves are causing mass fish deaths",
-            "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-31T14:10:39+08:00",
-            "snippet": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?"
-          }
-        ],
-        "key": "e42",
-        "summary": "BBC报道指出，超过一半的鱼类死亡事件发生在夏季，并探讨更多热浪可能对鱼类造成的影响。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "BBC"
-        ],
-        "latest_time": "12-31 14:10"
-      }
-    ],
-    "society": [
-      {
-        "title_zh": "全球多地举行2027年新年庆祝活动",
-        "category": "society",
-        "importance": 3,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T06:01:34+08:00",
-            "snippet": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
-          }
-        ],
-        "key": "e10",
-        "summary": "BBC报道，亚洲、中东、非洲和欧洲的民众以烟花、无人机表演和敲钟等方式迎接2027年新年。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "BBC"
-        ],
-        "latest_time": "01-01 06:01"
-      },
-      {
-        "title_zh": "匈牙利警方逮捕杀害罗姆女孩嫌疑人",
-        "category": "society",
         "importance": 3,
         "items": [
           {
             "source": "theguardian",
             "source_label": "卫报",
-            "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-            "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-            "published_at": "2026-12-31T21:41:41+08:00",
-            "snippet": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching"
+            "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+            "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+            "published_at": "2026-12-31T23:38:06+08:00",
+            "snippet": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giv"
           }
         ],
-        "key": "e32",
-        "summary": "卫报报道，匈牙利警方逮捕一名男子，此前一名九岁罗姆女孩遭枪击身亡。报道称，总理彼得·马扎尔在袭击发生后结束休假返回；嫌疑人据信曾发出种族主义威胁。",
+        "key": "e57",
+        "summary": "卫报报道，西班牙政府大力推广太阳能，通过创新税收优惠等措施，推动家庭安装可再生能源技术快速增长，同时维持较低电价。报道提及乌克兰和伊朗战事仍在持续的背景。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "卫报"
         ],
-        "latest_time": "12-31 21:41"
+        "latest_time": "12-31 23:38"
+      }
+    ],
+    "society": [
+      {
+        "title_zh": "克什米尔村庄遭雪崩掩埋 至少31人死亡",
+        "category": "society",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T01:53:40+08:00",
+            "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+            "published_at": "2026-12-31T22:46:28+08:00",
+            "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a cen"
+          }
+        ],
+        "key": "e59",
+        "summary": "BBC报道，克什米尔一处偏远山谷遭大规模雪崩掩埋村庄，至少31人死亡、数十人失踪，搜救仍在继续。卫报称救援人员已找到28具遗体，恐至少65人遇难，并称这是数十年来最严重的冬季风暴。",
+        "angle": "BBC侧重死亡与失踪人数及搜救进展；卫报侧重已找到遗体数量、恐遇难人数及冬季风暴背景。",
+        "n_sources": 2,
+        "sources": [
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "01-01 01:53"
+      },
+      {
+        "title_zh": "土耳其旅游大巴坠崖 23死25伤",
+        "category": "society",
+        "importance": 4,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+            "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-31T19:08:35+08:00",
+            "snippet": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
+          }
+        ],
+        "key": "e60",
+        "summary": "BBC报道，土耳其一辆旅游大巴在前往格鲁吉亚参加新年庆祝活动途中坠下约50米斜坡，造成23人死亡、25人受伤。",
+        "angle": "",
+        "n_sources": 1,
+        "sources": [
+          "BBC"
+        ],
+        "latest_time": "12-31 19:08"
       }
     ],
     "sports": [],
     "culture": [
       {
-        "title_zh": "北京大钟寺敲响108声钟声迎新年",
+        "title_zh": "演员起诉《侠盗猎车手6》角色与其相似",
         "category": "culture",
         "importance": 2,
         "items": [
           {
-            "source": "bjnews",
-            "source_label": "新京报",
-            "title": "钟鼓齐鸣迎新年，大钟寺敲响108声钟声",
-            "url": "https://www.bjnews.com.cn/detail/1798759653129822.html",
-            "published_at": "2027-01-01T07:33:00+08:00",
-            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
-          },
-          {
-            "source": "bjnews",
-            "source_label": "新京报",
-            "title": "视频｜钟鼓齐鸣，北京喜迎2027",
-            "url": "https://www.bjnews.com.cn/detail/1798756605129798.html",
-            "published_at": "2027-01-01T07:13:00+08:00",
-            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T01:09:13+08:00",
+            "snippet": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
           }
         ],
-        "key": "e9",
-        "summary": "新京报报道，北京大钟寺敲响108声钟声迎接新年，并以文字、图片、视频等全媒体形式呈现“钟鼓齐鸣”的迎新场景。",
+        "key": "e72",
+        "summary": "BBC报道，演员George Anthony Richardson起诉《侠盗猎车手6》中的角色Boobie Ike与其相似。他表示该角色的形象与自己的相貌“实质上”相似。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "新京报"
+          "BBC"
         ],
-        "latest_time": "01-01 07:33"
+        "latest_time": "01-01 01:09"
       }
     ]
   },
@@ -567,15 +568,16 @@
   },
   "keyword_hits": [
     {
-      "key": "e12",
-      "title_zh": "特朗普将加拿大汽车及零部件关税提高至35%",
+      "key": "e1",
+      "title_zh": "特朗普将加拿大汽车及零部件关税提至35%",
       "sources": [
-        "卫报"
+        "卫报",
+        "美联社"
       ]
     },
     {
-      "key": "e39",
-      "title_zh": "英格兰发布寒冷健康警报，风暴埃里克来袭",
+      "key": "e52",
+      "title_zh": "英格兰发布寒冷健康警报 风暴埃里克来袭",
       "sources": [
         "卫报"
       ]
