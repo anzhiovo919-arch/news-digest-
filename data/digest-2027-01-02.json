@@ -2,38 +2,38 @@
   "date": "2027-01-02",
   "title": "周末合刊 · 1月2日",
   "weekend": true,
-  "generated_at": "2027-01-02T10:42+08:00",
+  "generated_at": "2027-01-02T11:41+08:00",
   "window_start": "01-01 08:00",
   "window_end": "01-02 08:00",
-  "raw_count": 748,
+  "raw_count": 749,
   "total_events": 18,
-  "source_count": 8,
+  "source_count": 9,
   "top": [
     {
       "key": "e1",
-      "title_zh": "美以联合打击伊朗 伊朗发射导弹反击"
+      "title_zh": "美以联合打击伊朗，德黑兰发射导弹反击"
     },
     {
       "key": "e3",
-      "title_zh": "美军轰炸古巴军工设施 古巴称无人机用于防御"
+      "title_zh": "美国打击古巴哈瓦那船厂，古巴称无人机用于防御"
+    },
+    {
+      "key": "e4",
+      "title_zh": "乌克兰称俄方违反新年停火致6人死亡"
     },
     {
       "key": "e5",
-      "title_zh": "新年停火结束后俄乌互指违约 乌称俄袭击致6死"
+      "title_zh": "以军袭击加沙致至少20名巴勒斯坦人死亡"
     },
     {
-      "key": "e2",
-      "title_zh": "报道称以色列试图刺杀伊朗最高领袖"
-    },
-    {
-      "key": "e6",
-      "title_zh": "以色列袭击加沙致至少20名巴勒斯坦人死亡"
+      "key": "e40",
+      "title_zh": "克什米尔雪崩致至少72人死亡，救援受阻"
     }
   ],
   "categories": {
     "news": [
       {
-        "title_zh": "美以联合打击伊朗 伊朗发射导弹反击",
+        "title_zh": "美以联合打击伊朗，德黑兰发射导弹反击",
         "category": "news",
         "importance": 5,
         "items": [
@@ -78,14 +78,6 @@
             "snippet": "当地时间1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。(央视记者 许弢)"
           },
           {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "伊朗武装部队已向敌方目标发射导弹",
-            "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
-            "published_at": "2027-01-02T07:15:01+08:00",
-            "snippet": "当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。(总台记者 李健南)"
-          },
-          {
             "source": "aljazeera",
             "source_label": "半岛电视台",
             "title": "Iran fires missiles after new joint US-Israeli attack",
@@ -118,57 +110,40 @@
             "snippet": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves "
           },
           {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T07:42:46+08:00",
-            "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening."
-          },
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "耶路撒冷响起防空警报",
-            "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
-            "published_at": "2027-01-02T07:05:59+08:00",
-            "snippet": "新华社快讯：耶路撒冷2日凌晨响起防空警报。"
+            "source": "reuters",
+            "source_label": "路透社",
+            "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+            "published_at": "2027-01-02T07:19:46+08:00",
+            "snippet": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports &nbsp;&nbsp; Reuters"
           }
         ],
         "key": "e1",
-        "summary": "美以对伊朗境内目标发起新一轮联合军事打击，特朗普称美方动用导弹、航空力量和无人机，并称美以已恢复对伊打击。伊朗国家电视台称武装部队已向敌方目标发射导弹，耶路撒冷响起防空警报。英方称未使用英国基地，并撤走驻德黑兰人员。",
-        "angle": "美联社、路透社侧重打击行动与特朗普表态；半岛电视台侧重伊朗反击与爆炸；中国新闻网、央视网侧重以军证实与特朗普下令；卫报、BBC侧重外交动向与英方回应。",
-        "n_sources": 7,
+        "summary": "美联社、路透社、半岛电视台、央视网及中国新闻网报道，美国与以色列对伊朗境内目标发起新一轮联合军事打击。特朗普称美方动用导弹、航空力量和无人机实施打击，并称美以已恢复对伊打击；以军发言人办公室证实联合行动。半岛电视台报道伊朗随后发射导弹反击，德黑兰、耶路撒冷和特拉维夫传出爆炸声。卫报称特朗普与助手讨论打击选项，英国撤出驻德黑兰人员。",
+        "angle": "美联社、路透社侧重美以联合打击与特朗普表态；半岛电视台侧重伊朗导弹反击及多地爆炸；中国新闻网、央视网侧重以军证实与特朗普下令；卫报侧重外交动向与人员撤离。",
+        "n_sources": 6,
         "sources": [
           "美联社",
           "中国新闻网",
           "半岛电视台",
           "路透社",
           "央视网",
-          "卫报",
-          "BBC"
+          "卫报"
         ],
         "latest_time": "01-02 07:56"
       },
       {
-        "title_zh": "美军轰炸古巴军工设施 古巴称无人机用于防御",
+        "title_zh": "美国打击古巴哈瓦那船厂，古巴称无人机用于防御",
         "category": "news",
         "importance": 4,
         "items": [
           {
-            "source": "xinhua",
-            "source_label": "新华社",
-            "title": "现场直击｜古巴遭美军轰炸现场",
-            "url": "https://www.news.cn/photo/20270102/2e4f6029cd5444abbccc581dbbad4fc1/c.html",
-            "published_at": "2027-01-02T06:03:32+08:00",
-            "snippet": "现场直击｜古巴遭美军轰炸现场-古巴军方官员1月1日说，遭美军轰炸的格拉玛军工企业生产的军用装备仅用于防御性目的。"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-            "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T02:18:02+08:00",
-            "snippet": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+            "source": "ap",
+            "source_label": "美联社",
+            "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+            "published_at": "2027-01-02T07:06:00+08:00",
+            "snippet": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene &nbsp;&nbsp; AP News"
           },
           {
             "source": "bbc",
@@ -179,12 +154,12 @@
             "snippet": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
           },
           {
-            "source": "ap",
-            "source_label": "美联社",
-            "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
-            "published_at": "2027-01-02T07:06:00+08:00",
-            "snippet": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene &nbsp;&nbsp; AP News"
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-02T02:18:02+08:00",
+            "snippet": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
           },
           {
             "source": "aljazeera",
@@ -204,20 +179,19 @@
           }
         ],
         "key": "e3",
-        "summary": "古巴军方官员称，遭美军轰炸的格拉玛军工企业生产的军用装备仅用于防御性目的，该设施内有空中和海军无人机。BBC记者进入被毁的哈瓦那军工厂与船厂，美联社描述现场屋顶坍塌、器物散落。半岛电视台关注伊朗是否向古巴提供无人机及美方说法。劳尔·卡斯特罗表示相信古巴人能克服一切障碍。",
-        "angle": "新华社、BBC侧重古巴军方防御性用途说法；美联社、BBC侧重现场损毁；半岛电视台侧重美方关于伊朗与古巴无人机项目的说法；卫报侧重劳尔·卡斯特罗表态。",
-        "n_sources": 5,
+        "summary": "美联社和BBC报道美国打击古巴哈瓦那一处军事设施及海军船厂，现场可见坍塌屋顶与损毁设备。BBC称古巴军方负责人表示，被打击的无人机用于防御用途，该设施内有多架空中和海军无人机。半岛电视台报道美方关于伊朗向古巴提供无人机的说法，并称相关指控可追溯至2025年7月美国国务院报告。卫报报道劳尔·卡斯特罗在美方打击后首次发声，表示古巴人能克服一切障碍。",
+        "angle": "美联社、BBC侧重哈瓦那船厂现场与古巴对无人机用途的说明；半岛电视台侧重美方关于伊朗向古巴提供无人机的指控；卫报侧重劳尔·卡斯特罗表态。",
+        "n_sources": 4,
         "sources": [
-          "新华社",
-          "BBC",
           "美联社",
+          "BBC",
           "半岛电视台",
           "卫报"
         ],
         "latest_time": "01-02 07:06"
       },
       {
-        "title_zh": "新年停火结束后俄乌互指违约 乌称俄袭击致6死",
+        "title_zh": "乌克兰称俄方违反新年停火致6人死亡",
         "category": "news",
         "importance": 4,
         "items": [
@@ -246,9 +220,9 @@
             "snippet": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite "
           }
         ],
-        "key": "e5",
-        "summary": "新年停火结束后，俄乌互指对方违反美国斡旋的停火协议，双方称对方有数千次违约。乌克兰方面称俄方袭击致6人死亡，乌军报告前线多地遭袭；基辅在48小时停火结束后再次响起空袭警报。泽连斯基称赞乌克兰人的坚韧。",
-        "angle": "半岛电视台侧重全境导弹警报与双方互指违约；BBC、卫报侧重乌方称俄袭击致6人死亡及前线袭击。",
+        "key": "e4",
+        "summary": "BBC、卫报和半岛电视台报道，乌克兰称俄方在新年停火期间违反停火，造成6人死亡。乌军报告前线多地发生局部袭击，泽连斯基称赞乌克兰人的坚韧。半岛电视台称俄乌双方互相指责对方数千次违反美国斡旋的停火，停火结束后乌克兰多地再次响起导弹警报，基辅在48小时停火结束后再次响起空袭警报。",
+        "angle": "BBC侧重乌方称6人死亡及基辅警报；卫报侧重乌方指控与泽连斯基表态；半岛电视台侧重双方互指违反停火及全境导弹警报。",
         "n_sources": 3,
         "sources": [
           "半岛电视台",
@@ -258,39 +232,7 @@
         "latest_time": "01-02 07:37"
       },
       {
-        "title_zh": "报道称以色列试图刺杀伊朗最高领袖",
-        "category": "news",
-        "importance": 4,
-        "items": [
-          {
-            "source": "chinanews",
-            "source_label": "中国新闻网",
-            "title": "消息称以色列试图刺杀伊朗最高领袖",
-            "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
-            "published_at": "2027-01-02T07:26:12+08:00",
-            "snippet": "当地时间2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。"
-          },
-          {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-            "published_at": "2027-01-02T07:19:46+08:00",
-            "snippet": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports &nbsp;&nbsp; Reuters"
-          }
-        ],
-        "key": "e2",
-        "summary": "据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊；路透社援引Axios报道称以方曾试图刺杀该最高领袖。",
-        "angle": "中国新闻网侧重引述以色列12频道消息人士；路透社侧重引述Axios报道。",
-        "n_sources": 2,
-        "sources": [
-          "中国新闻网",
-          "路透社"
-        ],
-        "latest_time": "01-02 07:26"
-      },
-      {
-        "title_zh": "以色列袭击加沙致至少20名巴勒斯坦人死亡",
+        "title_zh": "以军袭击加沙致至少20名巴勒斯坦人死亡",
         "category": "news",
         "importance": 4,
         "items": [
@@ -311,20 +253,61 @@
             "snippet": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in I"
           }
         ],
-        "key": "e6",
-        "summary": "据医护人员和目击者称，以色列对加沙的袭击造成至少20名巴勒斯坦人死亡，其中加沙城一次袭击致一个家庭的七名成员死亡。报道称自以色列总理加迪·艾森科特就职并誓言结束哈马斯统治以来，袭击几乎每日发生；约旦河西岸定居者与士兵发生冲突。",
-        "angle": "BBC侧重医护人员与目击者说法及以总理表态；卫报侧重死亡人数、家庭遇难与约旦河西岸冲突。",
+        "key": "e5",
+        "summary": "BBC和卫报报道，以色列对加沙的袭击造成至少20名巴勒斯坦人死亡。BBC称医护人员和目击者提供上述信息，并称自以色列总理加迪·艾森科特就职并誓言结束哈马斯统治以来，袭击几乎每日发生。卫报称加沙城一次袭击致同一家庭七人死亡，并报道约旦河西岸定居者与士兵发生冲突。",
+        "angle": "BBC侧重医护人员与目击者说法及以总理表态；卫报侧重加沙城一家七人遇难及约旦河西岸冲突。",
         "n_sources": 2,
         "sources": [
           "BBC",
           "卫报"
         ],
         "latest_time": "01-02 06:20"
+      },
+      {
+        "title_zh": "纽约卡车爆炸致8人受伤，警方称似为意外",
+        "category": "news",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Several injured after truck explodes in New York",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+            "published_at": "2027-01-02T05:49:52+08:00",
+            "snippet": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Truck explosion in New York City injures eight people",
+            "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-02T04:38:39+08:00",
+            "snippet": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+            "published_at": "2027-01-02T05:20:29+08:00",
+            "snippet": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city."
+          }
+        ],
+        "key": "e20",
+        "summary": "纽约曼哈顿东村一辆厢式卡车发生爆炸，至少8人受伤，其中2人伤势严重。警方称爆炸似为意外，纽约警局表示没有恶意意图的证据。卫报称爆炸与卡车上的简易炉灶有关。",
+        "angle": "半岛电视台侧重伤者人数与严重程度；BBC侧重事发地点与官方意外判断；卫报侧重简易炉灶及警方表态。",
+        "n_sources": 3,
+        "sources": [
+          "半岛电视台",
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "01-02 05:49"
       }
     ],
     "business": [
       {
-        "title_zh": "英国能源价格上限上调26% 数百万家庭账单上涨",
+        "title_zh": "英国能源价格上限上调26%，数百万家庭账单上涨",
         "category": "business",
         "importance": 3,
         "items": [
@@ -347,46 +330,46 @@
           {
             "source": "bbc",
             "source_label": "BBC",
-            "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
-            "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T07:21:41+08:00",
-            "snippet": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages."
+            "title": "Could you be entitled to a £100 energy payment?",
+            "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T14:18:08+08:00",
+            "snippet": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment."
           }
         ],
-        "key": "e25",
-        "summary": "英国能源监管机构Ofgem的新价格上限已生效，英格兰、苏格兰和威尔士使用浮动费率合同的家庭能源成本上涨26%，数百万家庭账单随之上升。BBC同时报道称，家庭能源账单即将上涨，但仍有办法控制支出；多家报纸头版也关注能源行业持续存在的问题。",
-        "angle": "BBC侧重价格上限生效及家庭应对建议，并提及报纸头版对能源行业的关注。",
+        "key": "e45",
+        "summary": "BBC报道，监管机构Ofgem的新价格上限已生效，英格兰、苏格兰等地使用浮动费率合同的家庭能源成本上涨26%，数百万家庭账单上升。BBC另文介绍控制开支的方法，并称英格兰多达2000万户家庭本月将获得100英镑能源补贴。",
+        "angle": "",
         "n_sources": 1,
         "sources": [
           "BBC"
         ],
-        "latest_time": "01-02 07:21"
+        "latest_time": "01-01 18:43"
       },
       {
-        "title_zh": "英国大西部铁路司机获18%加薪方案",
+        "title_zh": "重庆新年首趟中欧班列驶向欧洲",
         "category": "business",
         "importance": 2,
         "items": [
           {
-            "source": "theguardian",
-            "source_label": "卫报",
-            "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-            "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
-            "published_at": "2027-01-02T00:46:48+08:00",
-            "snippet": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is ac"
+            "source": "xinhua",
+            "source_label": "新华社",
+            "title": "新年首发 重庆中欧班列驶向欧洲",
+            "url": "https://www.news.cn/photo/20270101/d4a2f3ce42974e2f8a11a0b2ed9b5130/c.html",
+            "published_at": "2027-01-01T15:50:08+08:00",
+            "snippet": "新年首发 重庆中欧班列驶向欧洲-新年伊始，一列装载汽摩配件、电子产品等货物的中欧班列从重庆团结村中心站鸣笛启程，这是重庆新年开出的首趟中欧班列。"
           }
         ],
-        "key": "e28",
-        "summary": "英国政府向大西部铁路（GWR）火车司机提出18%的加薪方案，并取消周日工作溢价。英国交通部表示，该协议的成本将通过铁路服务不再为周日工作支付更高费用来抵消。",
+        "key": "e39",
+        "summary": "新年伊始，一列装载汽摩配件、电子产品等货物的中欧班列从重庆团结村中心站鸣笛启程，这是重庆新年开出的首趟中欧班列，驶向欧洲。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "卫报"
+          "新华社"
         ],
-        "latest_time": "01-02 00:46"
+        "latest_time": "01-01 15:50"
       },
       {
-        "title_zh": "英国取消订阅新规生效 更易退订",
+        "title_zh": "英国新规使取消订阅更容易",
         "category": "business",
         "importance": 2,
         "items": [
@@ -407,8 +390,8 @@
             "snippet": "Why it's getting easier to end your subscriptions"
           }
         ],
-        "key": "e45",
-        "summary": "BBC报道，英国取消订阅新规生效，企业必须在续订付款到期前提醒客户，给客户时间决定是否终止合同，使退订更容易。",
+        "key": "e46",
+        "summary": "BBC报道，英国新规要求企业在续订付款到期前提醒客户，给客户时间决定是否终止合同，使取消订阅变得更容易。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -419,7 +402,7 @@
     ],
     "technology": [
       {
-        "title_zh": "中国拟立法约束失控AI模型",
+        "title_zh": "中国拟立法限制失控AI模型",
         "category": "technology",
         "importance": 4,
         "items": [
@@ -432,8 +415,8 @@
             "snippet": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encoura"
           }
         ],
-        "key": "e39",
-        "summary": "据卫报报道，中国提出新的规则草案，拟赋予北京关闭AI系统的权力，以约束失控的AI模型，但未要求强制性的独立安全测试。报道称此举引发对美国安全协议的期待。",
+        "key": "e48",
+        "summary": "卫报报道，中国提出新规草案，拟赋予北京关闭AI系统的权力，以遏制失控的AI模型，但未要求强制性的独立安全测试；报道称此举提升了人们对美中安全协议的期待。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -442,9 +425,9 @@
         "latest_time": "01-01 22:11"
       },
       {
-        "title_zh": "中国部署突破关键核心技术 培育新质生产力",
+        "title_zh": "中国突破关键核心技术培育新质生产力",
         "category": "technology",
-        "importance": 4,
+        "importance": 3,
         "items": [
           {
             "source": "cctv",
@@ -455,8 +438,8 @@
             "snippet": "2026年，我国科技创新和产业创新深度融合，关键核心技术接连突破。在新的一年，中国科技创新将继续向新向优，持续打通从“科技强”到“产业强”的通道，为培育壮大新质生产力积蓄动能。"
           }
         ],
-        "key": "e46",
-        "summary": "央视网报道，2026年中国科技创新与产业创新深度融合，关键核心技术接连突破；新的一年将继续向新向优，打通从“科技强”到“产业强”的通道，为培育壮大新质生产力积蓄动能。",
+        "key": "e35",
+        "summary": "央视网报道，2026年我国科技创新和产业创新深度融合，关键核心技术接连突破。新的一年，中国科技创新将继续向新向优，持续打通从“科技强”到“产业强”的通道，为培育壮大新质生产力积蓄动能。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -465,7 +448,7 @@
         "latest_time": "01-02 07:46"
       },
       {
-        "title_zh": "美国州级AI立法游说战升温",
+        "title_zh": "美国AI立法游说战升温",
         "category": "technology",
         "importance": 3,
         "items": [
@@ -478,8 +461,8 @@
             "snippet": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business &amp; my customers. We can’t aff"
           }
         ],
-        "key": "e40",
-        "summary": "据卫报报道，随着州议员提出更多AI法案，围绕美国AI法律的游说活动加剧，而特朗普政府保持不干预。报道援引15名议员的话，并提到广告牌等内容。",
+        "key": "e49",
+        "summary": "卫报报道，随着州议员提出更多AI法案，围绕美国AI立法的游说战升温。报道提到特朗普政府保持不介入姿态，并引述15名议员称，广告牌上展示了相关内容。",
         "angle": "",
         "n_sources": 1,
         "sources": [
@@ -490,113 +473,33 @@
     ],
     "health": [
       {
-        "title_zh": "英国五岁男童患败血症去世",
+        "title_zh": "早发性癌症：医学谜团与社会警钟",
         "category": "health",
-        "importance": 2,
+        "importance": 3,
         "items": [
           {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Five-year-old boy dies in parents' arms after developing sepsis",
-            "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T05:48:58+08:00",
-            "snippet": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever."
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+            "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+            "published_at": "2027-01-02T01:30:25+08:00",
+            "snippet": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the develop"
           }
         ],
-        "key": "e34",
-        "summary": "据BBC报道，来自雷克瑟姆的五岁男童Archer Silver在出现轻微发烧后被诊断患有败血症和1型糖尿病，最终在父母怀中去世。报道未提供更多细节。",
+        "key": "e53",
+        "summary": "卫报社论在假期期间展望2027年的主题，讨论早发性癌症：为何某些癌症在年轻人中上升更快，并将其称为一个医学谜团和社会警钟。",
         "angle": "",
         "n_sources": 1,
         "sources": [
-          "BBC"
+          "卫报"
         ],
-        "latest_time": "01-02 05:48"
-      },
-      {
-        "title_zh": "英国计划打造无烟一代 青少年怎么看",
-        "category": "health",
-        "importance": 2,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "What do teens think about UK plan for smoke-free generation",
-            "url": "https://www.bbc.co.uk/news/videos/c6vg22dqe8eyo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T14:26:05+08:00",
-            "snippet": "What do teens think about UK plan for smoke-free generation"
-          }
-        ],
-        "key": "e35",
-        "summary": "据BBC报道，英国计划打造“无烟一代”，报道关注青少年对这一计划的看法。素材仅提供标题，未包含具体观点或计划细节。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "BBC"
-        ],
-        "latest_time": "01-01 14:26"
+        "latest_time": "01-02 01:30"
       }
     ],
     "earth": [
       {
-        "title_zh": "美国加州新年风暴引发洪水预警",
+        "title_zh": "克什米尔雪崩致至少72人死亡，救援受阻",
         "category": "earth",
-        "importance": 3,
-        "items": [
-          {
-            "source": "aljazeera",
-            "source_label": "半岛电视台",
-            "title": "New year storm hits California",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-            "published_at": "2027-01-02T05:46:06+08:00",
-            "snippet": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days"
-          },
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T05:48:47+08:00",
-            "snippet": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
-          }
-        ],
-        "key": "e8",
-        "summary": "新年冬季风暴袭击美国加州，南加州多地维持洪水预警，风暴已持续数日。洛杉矶遭遇强降雨和龙卷风威胁，导致洪水、疏散和龙卷风警报，玫瑰碗比赛在其百余年历史上首次被推迟。",
-        "angle": "半岛电视台侧重南加州洪水预警持续；BBC侧重洛杉矶强降雨、龙卷风威胁及玫瑰碗比赛首次推迟。",
-        "n_sources": 2,
-        "sources": [
-          "半岛电视台",
-          "BBC"
-        ],
-        "latest_time": "01-02 05:48"
-      },
-      {
-        "title_zh": "风暴埃里克给英国部分地区带来降雪大风预警",
-        "category": "earth",
-        "importance": 2,
-        "items": [
-          {
-            "source": "bbc",
-            "source_label": "BBC",
-            "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-            "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-01T23:42:07+08:00",
-            "snippet": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
-          }
-        ],
-        "key": "e9",
-        "summary": "英国部分地区在新年当天迎来风暴埃里克，气象预报显示将出现降雪、结冰和强风，并发布相应预警。报道称，民众在庆祝新年之际需留意天气变化。",
-        "angle": "",
-        "n_sources": 1,
-        "sources": [
-          "BBC"
-        ],
-        "latest_time": "01-01 23:42"
-      }
-    ],
-    "society": [
-      {
-        "title_zh": "克什米尔雪崩致至少72人死亡 救援受阻",
-        "category": "society",
         "importance": 4,
         "items": [
           {
@@ -632,9 +535,9 @@
             "snippet": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
           }
         ],
-        "key": "e7",
-        "summary": "克什米尔地区发生雪崩，造成至少72人死亡，另有至少10人失踪，救援仍在进行，死亡人数预计上升。其中一次雪崩掩埋了Gund Gul Sheikh村。深雪和低温阻碍救援，当地村民称因移动网络中断、道路受阻，只能自行搜寻幸存者数日。",
-        "angle": "BBC侧重死亡人数、救援进展与村民自述；卫报侧重深雪和低温对救援的阻碍及失踪人数。",
+        "key": "e40",
+        "summary": "印控克什米尔地区发生雪崩，至少72人死亡，救援仍在偏远村庄继续，死亡人数预计可能上升。深雪和低温阻碍救援，古恩德古尔谢赫村被埋，至少10人失踪。当地村民称，因移动网络中断、道路受阻，他们自行挖掘寻找幸存者数日。",
+        "angle": "BBC侧重死亡人数、村民自救经历；卫报侧重深雪低温阻碍救援及失踪情况。",
         "n_sources": 2,
         "sources": [
           "BBC",
@@ -643,64 +546,197 @@
         "latest_time": "01-02 02:29"
       },
       {
-        "title_zh": "捷蓝航空客机前起落架故障 滑出跑道",
+        "title_zh": "冬季风暴袭击加州，洪水预警持续",
+        "category": "earth",
+        "importance": 3,
+        "items": [
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "New year storm hits California",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+            "published_at": "2027-01-02T05:46:06+08:00",
+            "snippet": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days"
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "California starts new year drenched by powerful winter storm",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+            "published_at": "2027-01-02T03:29:08+08:00",
+            "snippet": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the m"
+          }
+        ],
+        "key": "e42",
+        "summary": "半岛电视台报道，一场持续数日的冬季风暴袭击加州，南加州多地仍维持洪水预警。卫报报道称，加州新年伊始遭遇强冬季风暴，在三天雷暴后短暂间歇，预计降雨将持续到周五大部分时间。",
+        "angle": "半岛电视台侧重南加州洪水预警持续；卫报侧重风暴持续降雨及时间范围。",
+        "n_sources": 2,
+        "sources": [
+          "半岛电视台",
+          "卫报"
+        ],
+        "latest_time": "01-02 05:46"
+      }
+    ],
+    "society": [
+      {
+        "title_zh": "元旦假期首日中国跨区域人员流动超2亿人次",
         "category": "society",
         "importance": 3,
         "items": [
           {
-            "source": "reuters",
-            "source_label": "路透社",
-            "title": "JetBlue flight lands in Florida with nose gear up",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
-            "published_at": "2027-01-02T07:51:39+08:00",
-            "snippet": "JetBlue flight lands in Florida with nose gear up &nbsp;&nbsp; Reuters"
+            "source": "cctv",
+            "source_label": "央视网",
+            "title": "元旦假期首日 各地迎来交通出行高峰",
+            "url": "https://news.cctv.com/2027/01/02/ARTIlVOT6NTeBZbN5tmgnowm270102.shtml",
+            "published_at": "2027-01-02T07:10:47+08:00",
+            "snippet": "记者从交通运输部了解到，预计元旦假期第一天，全社会跨区域人员流动量超2.05亿人次。"
           },
           {
-            "source": "ap",
-            "source_label": "美联社",
-            "title": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
-            "published_at": "2027-01-02T07:18:00+08:00",
-            "snippet": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure &nbsp;&nbsp; AP News"
+            "source": "chinanews",
+            "source_label": "中国新闻网",
+            "title": "1月1日中国跨区域人员流动量预计超2亿人次",
+            "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758709.shtml",
+            "published_at": "2027-01-01T20:52:26+08:00",
+            "snippet": "中新社北京1月1日电 (记者 刘文文)记者从中国交通运输部获悉，2027年1月1日(元旦假期首日)，全社会跨区域人员流动量预计达20553万人次，环比增长1.9%，比2026年同期下降0.9%。"
           }
         ],
-        "key": "e10",
-        "summary": "捷蓝航空一架客机在佛罗里达州降落时前起落架发生故障，飞机以机头起落架收起的状态着陆，随后滑出跑道，乘客通过滑梯撤离。",
-        "angle": "路透社侧重前起落架收起着陆；美联社侧重滑出跑道及乘客使用滑梯撤离。",
+        "key": "e37",
+        "summary": "据交通运输部消息，2027年1月1日元旦假期首日，全社会跨区域人员流动量预计达20553万人次，超2亿人次，环比增长1.9%，比2026年同期下降0.9%。各地迎来交通出行高峰。",
+        "angle": "央视网侧重各地交通出行高峰；中新网侧重流动量具体数据及同比环比变化。",
         "n_sources": 2,
         "sources": [
-          "路透社",
-          "美联社"
+          "央视网",
+          "中国新闻网"
         ],
-        "latest_time": "01-02 07:51"
-      }
-    ],
-    "sports": [
+        "latest_time": "01-02 07:10"
+      },
       {
-        "title_zh": "巴西24岁前锋训练中头部受伤去世",
-        "category": "sports",
-        "importance": 2,
+        "title_zh": "瑞士滑雪胜地火灾一周年，遇难者家属悼念",
+        "category": "society",
+        "importance": 3,
         "items": [
           {
             "source": "bbc",
             "source_label": "BBC",
-            "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-            "published_at": "2027-01-02T03:08:26+08:00",
-            "snippet": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
+            "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+            "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T23:21:46+08:00",
+            "snippet": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+          },
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+            "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T20:16:53+08:00",
+            "snippet": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+            "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+            "published_at": "2027-01-01T21:49:01+08:00",
+            "snippet": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski "
           }
         ],
-        "key": "e68",
-        "summary": "巴西前锋阿瑟·塞尔斯去世，年仅24岁。他上个月在一次训练中头部严重受伤。BBC报道了这一消息，未提供更多细节。",
+        "key": "e59",
+        "summary": "瑞士克朗-蒙塔纳滑雪胜地火灾一周年，该火灾在新年庆祝期间造成41人死亡。幸存者、遇难者家属和急救人员举行纪念活动，部分伤者仍在重建生活。瑞士总统表示遇难者家属有权获得公正。",
+        "angle": "BBC侧重幸存者与家属的悼念及伤后重建；卫报侧重瑞士总统关于“获得公正的权利”的表态。",
+        "n_sources": 2,
+        "sources": [
+          "BBC",
+          "卫报"
+        ],
+        "latest_time": "01-01 23:21"
+      }
+    ],
+    "sports": [
+      {
+        "title_zh": "洛杉矶龙卷风暴雨致玫瑰碗比赛史上首次中断",
+        "category": "sports",
+        "importance": 3,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-02T05:48:47+08:00",
+            "snippet": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+          }
+        ],
+        "key": "e44",
+        "summary": "BBC报道，龙卷风和暴雨袭击洛杉矶，洪水、疏散和龙卷风威胁迫使玫瑰碗新年比赛在其一百多年历史上首次推迟，比赛史上首次中断。",
         "angle": "",
         "n_sources": 1,
         "sources": [
           "BBC"
         ],
-        "latest_time": "01-02 03:08"
+        "latest_time": "01-02 05:48"
       }
     ],
-    "culture": []
+    "culture": [
+      {
+        "title_zh": "全球各地以盛大庆祝迎接2027年",
+        "category": "culture",
+        "importance": 2,
+        "items": [
+          {
+            "source": "bbc",
+            "source_label": "BBC",
+            "title": "In pictures: World rings in new year with spectacular celebrations",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2027-01-01T19:47:07+08:00",
+            "snippet": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+          },
+          {
+            "source": "theguardian",
+            "source_label": "卫报",
+            "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+            "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+            "published_at": "2027-01-01T22:59:01+08:00",
+            "snippet": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to cr"
+          },
+          {
+            "source": "aljazeera",
+            "source_label": "半岛电视台",
+            "title": "Thousands take part in Dutch new year dive into sea",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+            "published_at": "2027-01-02T04:00:43+08:00",
+            "snippet": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition."
+          },
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "晨光落长城！来自世界各地的新年期许",
+            "url": "https://www.bjnews.com.cn/detail/1798806452129218.html",
+            "published_at": "2027-01-01T21:04:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+          },
+          {
+            "source": "bjnews",
+            "source_label": "新京报",
+            "title": "72位代表敲响永乐大钟，他们都有哪些新年愿望？",
+            "url": "https://www.bjnews.com.cn/detail/1798787890129122.html",
+            "published_at": "2027-01-01T15:25:00+08:00",
+            "snippet": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。"
+          }
+        ],
+        "key": "e60",
+        "summary": "全球多地以庆祝活动迎接2027年新年。伦敦举行年度烟花活动，市长萨迪克·汗传递“团结”信息，活动中包含大卫·爱登堡的“关键警告”；荷兰有超过一万人参加新年跳海传统活动；中国有长城晨光与永乐大钟敲响等迎新活动。",
+        "angle": "BBC以图片集呈现各地庆祝；卫报聚焦伦敦活动与市长表态；半岛电视台报道荷兰跳海传统；新京报关注长城晨光与永乐大钟。",
+        "n_sources": 4,
+        "sources": [
+          "BBC",
+          "卫报",
+          "半岛电视台",
+          "新京报"
+        ],
+        "latest_time": "01-02 04:00"
+      }
+    ]
   },
   "category_order": [
     "news",
